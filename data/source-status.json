@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-30T00:22:45.753146Z",
-  "successful_sites": 25,
+  "generated_at": "2026-11-30T13:51:05.798391Z",
+  "successful_sites": 22,
   "total_sites": 26,
-  "items_before_topic_filter": 137,
+  "items_before_topic_filter": 130,
   "sites": [
     {
       "site_id": "huazhu_ir",
       "site_name": "华住 H World IR",
       "category": "cr9_finance",
-      "ok": true,
-      "item_count": 1,
-      "duration_ms": 324,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 141,
+      "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/en/search/keyword/Huazhu"
     },
     {
       "site_id": "atour_ir",
       "site_name": "亚朵 Atour IR",
       "category": "cr9_finance",
-      "ok": true,
-      "item_count": 3,
-      "duration_ms": 394,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 85766,
+      "error": "HTTPSConnectionPool(host='ir.yaduo.com', port=443): Max retries exceeded with url: /rss/news-releases.xml (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ir.yaduo.com', port=443): Read timed out. (read timeout=20)\")) | fallback: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1853717&type=6-K&output=atom"
     },
     {
       "site_id": "bth_ir",
@@ -28,7 +28,7 @@
       "category": "cr9_finance",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 1442,
+      "duration_ms": 1675,
       "error": null
     },
     {
@@ -37,7 +37,7 @@
       "category": "supply_chain",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 3135,
+      "duration_ms": 2846,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "category": "policy",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 1211,
+      "duration_ms": 1003,
       "error": null
     },
     {
@@ -55,7 +55,7 @@
       "category": "policy",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 1612,
+      "duration_ms": 1678,
       "error": null
     },
     {
@@ -64,17 +64,17 @@
       "category": "supply_chain",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 1607,
+      "duration_ms": 2283,
       "error": null
     },
     {
       "site_id": "tripvivid",
       "site_name": "执惠 TripVivid",
       "category": "supply_chain",
-      "ok": true,
-      "item_count": 15,
-      "duration_ms": 6731,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 7250,
+      "error": "HTTPSConnectionPool(host='www.tripvivid.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))"
     },
     {
       "site_id": "pinchain",
@@ -82,17 +82,17 @@
       "category": "supply_chain",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1301,
+      "duration_ms": 3939,
       "error": null
     },
     {
       "site_id": "hotelmgmt",
       "site_name": "Hotel Management",
       "category": "ai_hotel",
-      "ok": false,
-      "item_count": 0,
-      "duration_ms": 93,
-      "error": "403 Client Error: Forbidden for url: https://www.hotelmanagement.net/rss.xml"
+      "ok": true,
+      "item_count": 10,
+      "duration_ms": 104,
+      "error": null
     },
     {
       "site_id": "skift",
@@ -100,7 +100,7 @@
       "category": "ai_hotel",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 1232,
+      "duration_ms": 1227,
       "error": null
     },
     {
@@ -109,7 +109,7 @@
       "category": "ai_hotel",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1018,
+      "duration_ms": 893,
       "error": null
     },
     {
@@ -118,7 +118,7 @@
       "category": "supply_chain",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 535,
+      "duration_ms": 282,
       "error": null
     },
     {
@@ -127,7 +127,7 @@
       "category": "supply_chain",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1007,
+      "duration_ms": 1273,
       "error": null
     },
     {
@@ -136,17 +136,17 @@
       "category": "ai_hotel",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 62,
+      "duration_ms": 112,
       "error": null
     },
     {
       "site_id": "trip_ir",
       "site_name": "携程 Trip.com IR",
       "category": "ota",
-      "ok": true,
+      "ok": false,
       "item_count": 0,
-      "duration_ms": 273,
-      "error": null
+      "duration_ms": 129,
+      "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/en/search/keyword/Trip.com%20Group"
     },
     {
       "site_id": "tuniu_ir",
@@ -154,7 +154,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 360,
+      "duration_ms": 470,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 493,
+      "duration_ms": 210,
       "error": null
     },
     {
@@ -172,7 +172,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 2,
-      "duration_ms": 486,
+      "duration_ms": 14382,
       "error": null
     },
     {
@@ -181,7 +181,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 169,
+      "duration_ms": 167,
       "error": null
     },
     {
@@ -190,7 +190,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 1627,
+      "duration_ms": 290,
       "error": null
     },
     {
@@ -199,7 +199,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 5,
-      "duration_ms": 8797,
+      "duration_ms": 31990,
       "error": null
     },
     {
@@ -208,7 +208,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 998,
+      "duration_ms": 882,
       "error": null
     },
     {
@@ -217,7 +217,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 786,
+      "duration_ms": 1969,
       "error": null
     },
     {
@@ -226,7 +226,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1274,
+      "duration_ms": 1502,
       "error": null
     },
     {
@@ -235,7 +235,7 @@
       "category": "ota",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 1346,
+      "duration_ms": 1507,
       "error": null
     }
   ]
