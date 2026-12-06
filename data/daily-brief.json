@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:41:39.958602Z",
+  "generated_at": "2026-12-06T17:56:30.630403Z",
   "window_hours": 1080,
   "total_items": 30,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9452,
-      "importance": 0.5898,
-      "importance_score": 0.9452,
+      "score": 0.9433,
+      "importance": 0.5879,
+      "importance_score": 0.9433,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9491,
+        "recency": 0.9396,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -97,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9434,
-      "importance": 0.588,
-      "importance_score": 0.9434,
+      "score": 0.9416,
+      "importance": 0.5861,
+      "importance_score": 0.9416,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9399,
+        "recency": 0.9304,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9411,
-      "importance": 0.5856,
-      "importance_score": 0.9411,
+      "score": 0.9393,
+      "importance": 0.5837,
+      "importance_score": 0.9393,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.928,
+        "recency": 0.9185,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -178,65 +178,6 @@
         "url": "https://insights.ehotelier.com/global-news/2026/12/03/sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028/?utm_source=rss&utm_medium=rss&utm_campaign=sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028",
         "source": "eHotelier",
         "source_name": "eHotelier"
-      }
-    },
-    {
-      "story_id": "story_375267a7af9d",
-      "title": "Discover the ultimate guest entertainment experience",
-      "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-      "primary_url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_375267a7af9d",
-          "title": "Discover the ultimate guest entertainment experience",
-          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:30:38Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_375267a7af9d",
-          "title": "Discover the ultimate guest entertainment experience",
-          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:30:38Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9393,
-      "importance": 0.5837,
-      "importance_score": 0.9393,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9183,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T15:30:38Z",
-      "latest_at": "2026-12-02T15:30:38Z",
-      "primary_item": {
-        "id": "hotelitem_375267a7af9d",
-        "title": "Discover the ultimate guest entertainment experience",
-        "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
       }
     },
     {
@@ -274,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9393,
-      "importance": 0.5837,
-      "importance_score": 0.9393,
+      "score": 0.9375,
+      "importance": 0.5819,
+      "importance_score": 0.9375,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9187,
+        "recency": 0.9093,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -294,6 +235,65 @@
         "id": "hotelitem_aa8b727195aa",
         "title": "What’s on a Hotel Operator’s Shopping List?",
         "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
+      }
+    },
+    {
+      "story_id": "story_375267a7af9d",
+      "title": "Discover the ultimate guest entertainment experience",
+      "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+      "primary_url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
+      "sources": [
+        {
+          "id": "hotelitem_375267a7af9d",
+          "title": "Discover the ultimate guest entertainment experience",
+          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-02T15:30:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Management"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_375267a7af9d",
+          "title": "Discover the ultimate guest entertainment experience",
+          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-02T15:30:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9374,
+      "importance": 0.5818,
+      "importance_score": 0.9374,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9089,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-02T15:30:38Z",
+      "latest_at": "2026-12-02T15:30:38Z",
+      "primary_item": {
+        "id": "hotelitem_375267a7af9d",
+        "title": "Discover the ultimate guest entertainment experience",
+        "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
       }
@@ -333,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9391,
-      "importance": 0.5835,
-      "importance_score": 0.9391,
+      "score": 0.9372,
+      "importance": 0.5816,
+      "importance_score": 0.9372,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9174,
+        "recency": 0.9079,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -392,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9317,
-      "importance": 0.5758,
-      "importance_score": 0.9317,
+      "score": 0.9298,
+      "importance": 0.5739,
+      "importance_score": 0.9298,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8789,
+        "recency": 0.8694,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -451,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9193,
-      "importance": 0.5258,
-      "importance_score": 0.9193,
+      "score": 0.9165,
+      "importance": 0.5239,
+      "importance_score": 0.9165,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6292,
+        "recency": 0.6197,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -510,14 +510,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9139,
-      "importance": 0.5221,
-      "importance_score": 0.9139,
+      "score": 0.9111,
+      "importance": 0.5202,
+      "importance_score": 0.9111,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6106,
+        "recency": 0.6011,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -569,14 +569,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8774,
-      "importance": 0.5921,
-      "importance_score": 0.8774,
+      "score": 0.8756,
+      "importance": 0.5902,
+      "importance_score": 0.8756,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9607,
+        "recency": 0.9512,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -608,7 +608,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -617,7 +617,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 2,
@@ -632,7 +632,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -641,7 +641,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 2,
@@ -661,8 +661,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -686,7 +686,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 1,
@@ -701,7 +701,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 1,
@@ -720,8 +720,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_e4da89d0da3b",
         "title": "岭南控股出售广之旅会展100%股权交割完成",
@@ -745,7 +745,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 1,
@@ -760,7 +760,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 1,
@@ -779,8 +779,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_0a1df9e3b1fa",
         "title": "环海湾文旅增持凯撒旅业0.77% 计划期限过半已耗资3769.78万元",
@@ -824,14 +824,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8553,
-      "importance": 0.5899,
-      "importance_score": 0.8553,
+      "score": 0.8535,
+      "importance": 0.588,
+      "importance_score": 0.8535,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9497,
+        "recency": 0.9402,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -883,14 +883,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8547,
-      "importance": 0.5893,
-      "importance_score": 0.8547,
+      "score": 0.8528,
+      "importance": 0.5874,
+      "importance_score": 0.8528,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9464,
+        "recency": 0.9369,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -942,14 +942,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8534,
-      "importance": 0.588,
-      "importance_score": 0.8534,
+      "score": 0.8516,
+      "importance": 0.5861,
+      "importance_score": 0.8516,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9399,
+        "recency": 0.9304,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1001,14 +1001,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8511,
-      "importance": 0.5856,
-      "importance_score": 0.8511,
+      "score": 0.8493,
+      "importance": 0.5837,
+      "importance_score": 0.8493,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9281,
+        "recency": 0.9186,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1060,14 +1060,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8447,
-      "importance": 0.579,
-      "importance_score": 0.8447,
+      "score": 0.8429,
+      "importance": 0.5771,
+      "importance_score": 0.8429,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.895,
+        "recency": 0.8855,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1119,14 +1119,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8433,
-      "importance": 0.593,
-      "importance_score": 0.8433,
+      "score": 0.8414,
+      "importance": 0.5911,
+      "importance_score": 0.8414,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.965,
+        "recency": 0.9555,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1178,14 +1178,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8419,
-      "importance": 0.5916,
-      "importance_score": 0.8419,
+      "score": 0.84,
+      "importance": 0.5897,
+      "importance_score": 0.84,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9578,
+        "recency": 0.9483,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1237,14 +1237,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8417,
-      "importance": 0.5914,
-      "importance_score": 0.8417,
+      "score": 0.8398,
+      "importance": 0.5895,
+      "importance_score": 0.8398,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9568,
+        "recency": 0.9473,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1296,14 +1296,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8406,
-      "importance": 0.5747,
-      "importance_score": 0.8406,
+      "score": 0.8388,
+      "importance": 0.5728,
+      "importance_score": 0.8388,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8737,
+        "recency": 0.8642,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1355,14 +1355,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8387,
-      "importance": 0.5882,
-      "importance_score": 0.8387,
+      "score": 0.8368,
+      "importance": 0.5863,
+      "importance_score": 0.8368,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9412,
+        "recency": 0.9317,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1414,14 +1414,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.835,
-      "importance": 0.5844,
-      "importance_score": 0.835,
+      "score": 0.8331,
+      "importance": 0.5825,
+      "importance_score": 0.8331,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.922,
+        "recency": 0.9126,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1473,14 +1473,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.574,
-      "importance_score": 0.8249,
+      "score": 0.8231,
+      "importance": 0.5721,
+      "importance_score": 0.8231,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8698,
+        "recency": 0.8603,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1498,65 +1498,6 @@
       }
     },
     {
-      "story_id": "story_e7a7d2e3695c",
-      "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-      "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/",
-      "primary_url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/",
-      "source": "Hotel Dive",
-      "source_name": "Hotel Dive",
-      "sources": [
-        {
-          "id": "hotelitem_e7a7d2e3695c",
-          "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-          "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-04T14:19:15Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Dive"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_e7a7d2e3695c",
-          "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-          "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-04T14:19:15Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8126,
-      "importance": 0.5923,
-      "importance_score": 0.8126,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9617,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T14:19:15Z",
-      "latest_at": "2026-12-04T14:19:15Z",
-      "primary_item": {
-        "id": "hotelitem_e7a7d2e3695c",
-        "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-        "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/",
-        "source": "Hotel Dive",
-        "source_name": "Hotel Dive"
-      }
-    },
-    {
       "story_id": "story_74b14c5525a2",
       "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
       "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
@@ -1571,7 +1512,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 1,
@@ -1586,7 +1527,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 1,
@@ -1605,8 +1546,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -1630,7 +1571,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 1,
@@ -1645,7 +1586,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 1,
@@ -1664,8 +1605,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_bab64c1bf2d8",
         "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
@@ -1689,7 +1630,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 1,
@@ -1704,7 +1645,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 1,
@@ -1723,8 +1664,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1748,7 +1689,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "source_count": 1,
@@ -1763,7 +1704,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T07:41:39.958602Z"
+          "published_at": "2026-12-06T17:56:30.630403Z"
         }
       ],
       "item_count": 1,
@@ -1782,12 +1723,71 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T07:41:39.958602Z",
-      "latest_at": "2026-12-06T07:41:39.958602Z",
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
       "primary_item": {
         "id": "hotelitem_fbf410613f99",
         "title": "Agoda and Emerging Travel Group Enter Strate ... Digital travel platform Agoda and Emerging Travel Group (ETG), a global travel technology company oper ... October 15, 2026 / Partnership",
         "url": "https://www.agoda.com/press/agoda-and-emerging-travel-group-enter-strategic-partnership/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_c49651e33f20",
+      "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
+      "url": "https://www.agoda.com/press/agoda-accessibility-and-inclusion-in-hospitality-training/",
+      "primary_url": "https://www.agoda.com/press/agoda-accessibility-and-inclusion-in-hospitality-training/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_c49651e33f20",
+          "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
+          "url": "https://www.agoda.com/press/agoda-accessibility-and-inclusion-in-hospitality-training/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-06T17:56:30.630403Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_c49651e33f20",
+          "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
+          "url": "https://www.agoda.com/press/agoda-accessibility-and-inclusion-in-hospitality-training/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-06T17:56:30.630403Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-06T17:56:30.630403Z",
+      "latest_at": "2026-12-06T17:56:30.630403Z",
+      "primary_item": {
+        "id": "hotelitem_c49651e33f20",
+        "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
+        "url": "https://www.agoda.com/press/agoda-accessibility-and-inclusion-in-hospitality-training/",
         "source": "Agoda",
         "source_name": "Agoda"
       }
