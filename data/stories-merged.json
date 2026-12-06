@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:09:59.827682Z",
+  "generated_at": "2026-12-06T07:41:39.958602Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9465,
-      "importance": 0.5912,
-      "importance_score": 0.9465,
+      "score": 0.9452,
+      "importance": 0.5898,
+      "importance_score": 0.9452,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.956,
+        "recency": 0.9491,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -97,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9447,
-      "importance": 0.5894,
-      "importance_score": 0.9447,
+      "score": 0.9434,
+      "importance": 0.588,
+      "importance_score": 0.9434,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9468,
+        "recency": 0.9399,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9425,
-      "importance": 0.587,
-      "importance_score": 0.9425,
+      "score": 0.9411,
+      "importance": 0.5856,
+      "importance_score": 0.9411,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9349,
+        "recency": 0.928,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -178,65 +178,6 @@
         "url": "https://insights.ehotelier.com/global-news/2026/12/03/sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028/?utm_source=rss&utm_medium=rss&utm_campaign=sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028",
         "source": "eHotelier",
         "source_name": "eHotelier"
-      }
-    },
-    {
-      "story_id": "story_aa8b727195aa",
-      "title": "What’s on a Hotel Operator’s Shopping List?",
-      "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-      "primary_url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_aa8b727195aa",
-          "title": "What’s on a Hotel Operator’s Shopping List?",
-          "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:56:35Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_aa8b727195aa",
-          "title": "What’s on a Hotel Operator’s Shopping List?",
-          "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:56:35Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9407,
-      "importance": 0.5851,
-      "importance_score": 0.9407,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9257,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T15:56:35Z",
-      "latest_at": "2026-12-02T15:56:35Z",
-      "primary_item": {
-        "id": "hotelitem_aa8b727195aa",
-        "title": "What’s on a Hotel Operator’s Shopping List?",
-        "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
       }
     },
     {
@@ -274,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9406,
-      "importance": 0.5851,
-      "importance_score": 0.9406,
+      "score": 0.9393,
+      "importance": 0.5837,
+      "importance_score": 0.9393,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9253,
+        "recency": 0.9183,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -294,6 +235,65 @@
         "id": "hotelitem_375267a7af9d",
         "title": "Discover the ultimate guest entertainment experience",
         "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
+      }
+    },
+    {
+      "story_id": "story_aa8b727195aa",
+      "title": "What’s on a Hotel Operator’s Shopping List?",
+      "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
+      "primary_url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
+      "sources": [
+        {
+          "id": "hotelitem_aa8b727195aa",
+          "title": "What’s on a Hotel Operator’s Shopping List?",
+          "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-02T15:56:35Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Management"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_aa8b727195aa",
+          "title": "What’s on a Hotel Operator’s Shopping List?",
+          "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-02T15:56:35Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9393,
+      "importance": 0.5837,
+      "importance_score": 0.9393,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9187,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-02T15:56:35Z",
+      "latest_at": "2026-12-02T15:56:35Z",
+      "primary_item": {
+        "id": "hotelitem_aa8b727195aa",
+        "title": "What’s on a Hotel Operator’s Shopping List?",
+        "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
       }
@@ -333,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9404,
-      "importance": 0.5849,
-      "importance_score": 0.9404,
+      "score": 0.9391,
+      "importance": 0.5835,
+      "importance_score": 0.9391,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9243,
+        "recency": 0.9174,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -392,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.933,
-      "importance": 0.5772,
-      "importance_score": 0.933,
+      "score": 0.9317,
+      "importance": 0.5758,
+      "importance_score": 0.9317,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8859,
+        "recency": 0.8789,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -451,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9214,
-      "importance": 0.5272,
-      "importance_score": 0.9214,
+      "score": 0.9193,
+      "importance": 0.5258,
+      "importance_score": 0.9193,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6361,
+        "recency": 0.6292,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -510,14 +510,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9159,
-      "importance": 0.5235,
-      "importance_score": 0.9159,
+      "score": 0.9139,
+      "importance": 0.5221,
+      "importance_score": 0.9139,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6175,
+        "recency": 0.6106,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -569,14 +569,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8788,
-      "importance": 0.5935,
-      "importance_score": 0.8788,
+      "score": 0.8774,
+      "importance": 0.5921,
+      "importance_score": 0.8774,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9677,
+        "recency": 0.9607,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -608,7 +608,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -617,7 +617,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 2,
@@ -632,7 +632,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -641,7 +641,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 2,
@@ -661,8 +661,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -686,7 +686,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 1,
@@ -701,7 +701,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 1,
@@ -720,8 +720,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_e4da89d0da3b",
         "title": "岭南控股出售广之旅会展100%股权交割完成",
@@ -745,7 +745,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 1,
@@ -760,7 +760,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 1,
@@ -779,8 +779,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_0a1df9e3b1fa",
         "title": "环海湾文旅增持凯撒旅业0.77% 计划期限过半已耗资3769.78万元",
@@ -824,14 +824,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8566,
-      "importance": 0.5913,
-      "importance_score": 0.8566,
+      "score": 0.8553,
+      "importance": 0.5899,
+      "importance_score": 0.8553,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9567,
+        "recency": 0.9497,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -883,14 +883,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.856,
-      "importance": 0.5907,
-      "importance_score": 0.856,
+      "score": 0.8547,
+      "importance": 0.5893,
+      "importance_score": 0.8547,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9534,
+        "recency": 0.9464,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -942,14 +942,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8548,
-      "importance": 0.5894,
-      "importance_score": 0.8548,
+      "score": 0.8534,
+      "importance": 0.588,
+      "importance_score": 0.8534,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9469,
+        "recency": 0.9399,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1001,14 +1001,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8525,
-      "importance": 0.587,
-      "importance_score": 0.8525,
+      "score": 0.8511,
+      "importance": 0.5856,
+      "importance_score": 0.8511,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.935,
+        "recency": 0.9281,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1060,14 +1060,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8461,
-      "importance": 0.5804,
-      "importance_score": 0.8461,
+      "score": 0.8447,
+      "importance": 0.579,
+      "importance_score": 0.8447,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9019,
+        "recency": 0.895,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1119,14 +1119,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8446,
-      "importance": 0.5944,
-      "importance_score": 0.8446,
+      "score": 0.8433,
+      "importance": 0.593,
+      "importance_score": 0.8433,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.972,
+        "recency": 0.965,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1178,14 +1178,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8432,
-      "importance": 0.593,
-      "importance_score": 0.8432,
+      "score": 0.8419,
+      "importance": 0.5916,
+      "importance_score": 0.8419,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9648,
+        "recency": 0.9578,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1237,14 +1237,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.843,
-      "importance": 0.5928,
-      "importance_score": 0.843,
+      "score": 0.8417,
+      "importance": 0.5914,
+      "importance_score": 0.8417,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9638,
+        "recency": 0.9568,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1296,14 +1296,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.842,
-      "importance": 0.5761,
-      "importance_score": 0.842,
+      "score": 0.8406,
+      "importance": 0.5747,
+      "importance_score": 0.8406,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8807,
+        "recency": 0.8737,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1355,14 +1355,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.84,
-      "importance": 0.5896,
-      "importance_score": 0.84,
+      "score": 0.8387,
+      "importance": 0.5882,
+      "importance_score": 0.8387,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9482,
+        "recency": 0.9412,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1414,14 +1414,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8363,
-      "importance": 0.5858,
-      "importance_score": 0.8363,
+      "score": 0.835,
+      "importance": 0.5844,
+      "importance_score": 0.835,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.929,
+        "recency": 0.922,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1473,14 +1473,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8262,
-      "importance": 0.5753,
-      "importance_score": 0.8262,
+      "score": 0.8249,
+      "importance": 0.574,
+      "importance_score": 0.8249,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8767,
+        "recency": 0.8698,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1532,14 +1532,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.814,
-      "importance": 0.5937,
-      "importance_score": 0.814,
+      "score": 0.8126,
+      "importance": 0.5923,
+      "importance_score": 0.8126,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9687,
+        "recency": 0.9617,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1571,7 +1571,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 1,
@@ -1586,7 +1586,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 1,
@@ -1605,8 +1605,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -1630,7 +1630,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 1,
@@ -1645,7 +1645,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 1,
@@ -1664,8 +1664,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_bab64c1bf2d8",
         "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
@@ -1689,7 +1689,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 1,
@@ -1704,7 +1704,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 1,
@@ -1723,8 +1723,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1748,7 +1748,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "source_count": 1,
@@ -1763,7 +1763,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-06T00:09:59.827682Z"
+          "published_at": "2026-12-06T07:41:39.958602Z"
         }
       ],
       "item_count": 1,
@@ -1782,8 +1782,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-06T00:09:59.827682Z",
-      "latest_at": "2026-12-06T00:09:59.827682Z",
+      "earliest_at": "2026-12-06T07:41:39.958602Z",
+      "latest_at": "2026-12-06T07:41:39.958602Z",
       "primary_item": {
         "id": "hotelitem_fbf410613f99",
         "title": "Agoda and Emerging Travel Group Enter Strate ... Digital travel platform Agoda and Emerging Travel Group (ETG), a global travel technology company oper ... October 15, 2026 / Partnership",
