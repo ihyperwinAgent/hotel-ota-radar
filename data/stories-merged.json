@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:38:09.669609Z",
+  "generated_at": "2026-12-09T05:51:42.005080Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9851,
-      "importance": 0.5716,
-      "importance_score": 0.9851,
+      "score": 0.9831,
+      "importance": 0.5695,
+      "importance_score": 0.9831,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8581,
+        "recency": 0.8477,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -97,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9478,
-      "importance": 0.5925,
-      "importance_score": 0.9478,
+      "score": 0.9458,
+      "importance": 0.5904,
+      "importance_score": 0.9458,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9626,
+        "recency": 0.9522,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9477,
-      "importance": 0.5925,
-      "importance_score": 0.9477,
+      "score": 0.9457,
+      "importance": 0.5904,
+      "importance_score": 0.9457,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9623,
+        "recency": 0.9519,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9352,
-      "importance": 0.595,
-      "importance_score": 0.9352,
+      "score": 0.9332,
+      "importance": 0.593,
+      "importance_score": 0.9332,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9752,
+        "recency": 0.9648,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9329,
-      "importance": 0.5771,
-      "importance_score": 0.9329,
+      "score": 0.9309,
+      "importance": 0.575,
+      "importance_score": 0.9309,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8853,
+        "recency": 0.8749,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -296,183 +296,6 @@
         "url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
         "source": "Hotel Dive",
         "source_name": "Hotel Dive"
-      }
-    },
-    {
-      "story_id": "story_aa8b727195aa",
-      "title": "What’s on a Hotel Operator’s Shopping List?",
-      "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-      "primary_url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_aa8b727195aa",
-          "title": "What’s on a Hotel Operator’s Shopping List?",
-          "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:56:35Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_aa8b727195aa",
-          "title": "What’s on a Hotel Operator’s Shopping List?",
-          "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:56:35Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9288,
-      "importance": 0.5728,
-      "importance_score": 0.9288,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8642,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T15:56:35Z",
-      "latest_at": "2026-12-02T15:56:35Z",
-      "primary_item": {
-        "id": "hotelitem_aa8b727195aa",
-        "title": "What’s on a Hotel Operator’s Shopping List?",
-        "url": "https://www.hotelmanagement.net/sponsored/whats-hotel-operators-shopping-list",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
-      }
-    },
-    {
-      "story_id": "story_375267a7af9d",
-      "title": "Discover the ultimate guest entertainment experience",
-      "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-      "primary_url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_375267a7af9d",
-          "title": "Discover the ultimate guest entertainment experience",
-          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:30:38Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_375267a7af9d",
-          "title": "Discover the ultimate guest entertainment experience",
-          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-02T15:30:38Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9287,
-      "importance": 0.5728,
-      "importance_score": 0.9287,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8638,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T15:30:38Z",
-      "latest_at": "2026-12-02T15:30:38Z",
-      "primary_item": {
-        "id": "hotelitem_375267a7af9d",
-        "title": "Discover the ultimate guest entertainment experience",
-        "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
-      }
-    },
-    {
-      "story_id": "story_7bcb209b89d0",
-      "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
-      "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
-      "primary_url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_7bcb209b89d0",
-          "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
-          "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-11-30T20:56:36Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_7bcb209b89d0",
-          "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
-          "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-11-30T20:56:36Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9191,
-      "importance": 0.5649,
-      "importance_score": 0.9191,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8244,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-30T20:56:36Z",
-      "latest_at": "2026-11-30T20:56:36Z",
-      "primary_item": {
-        "id": "hotelitem_7bcb209b89d0",
-        "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
-        "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
       }
     },
     {
@@ -510,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9033,
-      "importance": 0.5149,
-      "importance_score": 0.9033,
+      "score": 0.9003,
+      "importance": 0.5128,
+      "importance_score": 0.9003,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5746,
+        "recency": 0.5642,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -569,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8978,
-      "importance": 0.5112,
-      "importance_score": 0.8978,
+      "score": 0.8948,
+      "importance": 0.5091,
+      "importance_score": 0.8948,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.556,
+        "recency": 0.5456,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -628,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8643,
-      "importance": 0.5993,
-      "importance_score": 0.8643,
+      "score": 0.8623,
+      "importance": 0.5972,
+      "importance_score": 0.8623,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9964,
+        "recency": 0.986,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -687,14 +510,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8642,
-      "importance": 0.5992,
-      "importance_score": 0.8642,
+      "score": 0.8622,
+      "importance": 0.5971,
+      "importance_score": 0.8622,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9961,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -726,7 +549,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -735,7 +558,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "source_count": 2,
@@ -750,7 +573,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -759,7 +582,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "item_count": 2,
@@ -779,8 +602,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-08T18:38:09.669609Z",
-      "latest_at": "2026-12-08T18:38:09.669609Z",
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -824,14 +647,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8599,
-      "importance": 0.5948,
-      "importance_score": 0.8599,
+      "score": 0.8579,
+      "importance": 0.5927,
+      "importance_score": 0.8579,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9738,
+        "recency": 0.9634,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -883,14 +706,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8578,
-      "importance": 0.5925,
-      "importance_score": 0.8578,
+      "score": 0.8558,
+      "importance": 0.5905,
+      "importance_score": 0.8558,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9627,
+        "recency": 0.9523,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -942,14 +765,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8451,
-      "importance": 0.595,
-      "importance_score": 0.8451,
+      "score": 0.8431,
+      "importance": 0.5929,
+      "importance_score": 0.8431,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9748,
+        "recency": 0.9644,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1001,14 +824,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8448,
-      "importance": 0.579,
-      "importance_score": 0.8448,
+      "score": 0.8428,
+      "importance": 0.577,
+      "importance_score": 0.8428,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8952,
+        "recency": 0.8848,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1060,14 +883,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8445,
-      "importance": 0.5943,
-      "importance_score": 0.8445,
+      "score": 0.8425,
+      "importance": 0.5922,
+      "importance_score": 0.8425,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9715,
+        "recency": 0.9611,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1082,65 +905,6 @@
         "url": "https://boutiquehotelnews.com/news/finance-and-investment/rosso-capital-assetstone/?utm_source=rss&utm_medium=rss&utm_campaign=rosso-capital-assetstone",
         "source": "Boutique Hotel News",
         "source_name": "Boutique Hotel News"
-      }
-    },
-    {
-      "story_id": "story_3271a1c07c92",
-      "title": "ESTABLISHED VIRGINIA HOTEL OFFERS STRONG CASH FLOW & GROWTH OPPORTUNITIES",
-      "url": "https://www.hotelmanagement.net/resource/established-virginia-hotel-offers-strong-cash-flow-growth-opportunities",
-      "primary_url": "https://www.hotelmanagement.net/resource/established-virginia-hotel-offers-strong-cash-flow-growth-opportunities",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_3271a1c07c92",
-          "title": "ESTABLISHED VIRGINIA HOTEL OFFERS STRONG CASH FLOW & GROWTH OPPORTUNITIES",
-          "url": "https://www.hotelmanagement.net/resource/established-virginia-hotel-offers-strong-cash-flow-growth-opportunities",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-03T21:50:45Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_3271a1c07c92",
-          "title": "ESTABLISHED VIRGINIA HOTEL OFFERS STRONG CASH FLOW & GROWTH OPPORTUNITIES",
-          "url": "https://www.hotelmanagement.net/resource/established-virginia-hotel-offers-strong-cash-flow-growth-opportunities",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-03T21:50:45Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8441,
-      "importance": 0.5784,
-      "importance_score": 0.8441,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8919,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-03T21:50:45Z",
-      "latest_at": "2026-12-03T21:50:45Z",
-      "primary_item": {
-        "id": "hotelitem_3271a1c07c92",
-        "title": "ESTABLISHED VIRGINIA HOTEL OFFERS STRONG CASH FLOW & GROWTH OPPORTUNITIES",
-        "url": "https://www.hotelmanagement.net/resource/established-virginia-hotel-offers-strong-cash-flow-growth-opportunities",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
       }
     },
     {
@@ -1178,14 +942,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8429,
-      "importance": 0.5771,
-      "importance_score": 0.8429,
+      "score": 0.8409,
+      "importance": 0.575,
+      "importance_score": 0.8409,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8853,
+        "recency": 0.8749,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1237,14 +1001,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8327,
-      "importance": 0.5821,
-      "importance_score": 0.8327,
+      "score": 0.8307,
+      "importance": 0.58,
+      "importance_score": 0.8307,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9105,
+        "recency": 0.9001,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1296,14 +1060,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8313,
-      "importance": 0.5806,
-      "importance_score": 0.8313,
+      "score": 0.8293,
+      "importance": 0.5786,
+      "importance_score": 0.8293,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9032,
+        "recency": 0.8928,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1355,14 +1119,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8311,
-      "importance": 0.5804,
-      "importance_score": 0.8311,
+      "score": 0.8291,
+      "importance": 0.5784,
+      "importance_score": 0.8291,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9022,
+        "recency": 0.8918,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1377,6 +1141,65 @@
         "url": "https://boutiquehotelnews.com/news/branded-residences/troo-w-manchester/?utm_source=rss&utm_medium=rss&utm_campaign=troo-w-manchester",
         "source": "Boutique Hotel News",
         "source_name": "Boutique Hotel News"
+      }
+    },
+    {
+      "story_id": "story_90c3887acd75",
+      "title": "途家：今冬连住15天及以上旅居订单同比涨三成",
+      "url": "https://www.pinchain.com/article/353944",
+      "primary_url": "https://www.pinchain.com/article/353944",
+      "source": "品橙旅游",
+      "source_name": "品橙旅游",
+      "sources": [
+        {
+          "id": "hotelitem_90c3887acd75",
+          "title": "途家：今冬连住15天及以上旅居订单同比涨三成",
+          "url": "https://www.pinchain.com/article/353944",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-09T03:05:44Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "品橙旅游"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_90c3887acd75",
+          "title": "途家：今冬连住15天及以上旅居订单同比涨三成",
+          "url": "https://www.pinchain.com/article/353944",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-09T03:05:44Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.817,
+      "importance": 0.5995,
+      "importance_score": 0.817,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9974,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-09T03:05:44Z",
+      "latest_at": "2026-12-09T03:05:44Z",
+      "primary_item": {
+        "id": "hotelitem_90c3887acd75",
+        "title": "途家：今冬连住15天及以上旅居订单同比涨三成",
+        "url": "https://www.pinchain.com/article/353944",
+        "source": "品橙旅游",
+        "source_name": "品橙旅游"
       }
     },
     {
@@ -1414,14 +1237,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8156,
-      "importance": 0.598,
-      "importance_score": 0.8156,
+      "score": 0.8136,
+      "importance": 0.5959,
+      "importance_score": 0.8136,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.99,
+        "recency": 0.9796,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1473,14 +1296,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8154,
-      "importance": 0.5979,
-      "importance_score": 0.8154,
+      "score": 0.8134,
+      "importance": 0.5958,
+      "importance_score": 0.8134,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9894,
+        "recency": 0.979,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1512,7 +1335,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "source_count": 1,
@@ -1527,7 +1350,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "item_count": 1,
@@ -1546,8 +1369,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-08T18:38:09.669609Z",
-      "latest_at": "2026-12-08T18:38:09.669609Z",
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -1571,7 +1394,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "source_count": 1,
@@ -1586,7 +1409,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "item_count": 1,
@@ -1605,8 +1428,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-08T18:38:09.669609Z",
-      "latest_at": "2026-12-08T18:38:09.669609Z",
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
       "primary_item": {
         "id": "hotelitem_bab64c1bf2d8",
         "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
@@ -1630,7 +1453,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "source_count": 1,
@@ -1645,7 +1468,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "item_count": 1,
@@ -1664,8 +1487,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-08T18:38:09.669609Z",
-      "latest_at": "2026-12-08T18:38:09.669609Z",
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1689,7 +1512,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "source_count": 1,
@@ -1704,7 +1527,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "item_count": 1,
@@ -1723,8 +1546,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-08T18:38:09.669609Z",
-      "latest_at": "2026-12-08T18:38:09.669609Z",
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
       "primary_item": {
         "id": "hotelitem_fbf410613f99",
         "title": "Agoda and Emerging Travel Group Enter Strate ... Digital travel platform Agoda and Emerging Travel Group (ETG), a global travel technology company oper ... October 15, 2026 / Partnership",
@@ -1748,7 +1571,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "source_count": 1,
@@ -1763,7 +1586,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-08T18:38:09.669609Z"
+          "published_at": "2026-12-09T05:51:42.005080Z"
         }
       ],
       "item_count": 1,
@@ -1782,12 +1605,189 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-08T18:38:09.669609Z",
-      "latest_at": "2026-12-08T18:38:09.669609Z",
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
       "primary_item": {
         "id": "hotelitem_c49651e33f20",
         "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
         "url": "https://www.agoda.com/press/agoda-accessibility-and-inclusion-in-hospitality-training/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_5d77eb803d03",
+      "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+      "primary_url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_5d77eb803d03",
+          "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-09T05:51:42.005080Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_5d77eb803d03",
+          "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-09T05:51:42.005080Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
+      "primary_item": {
+        "id": "hotelitem_5d77eb803d03",
+        "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_d6c458274c88",
+      "title": "Agoda and OpenAI Bring AI Learning to Life a ... Digital travel platform Agoda hosted the 12th edition of Agoda Tech Camp Day on 5–6 November, welcomin ... November 6, 2026 / Sustainability",
+      "url": "https://www.agoda.com/press/agoda-12th-tech-camp-day/",
+      "primary_url": "https://www.agoda.com/press/agoda-12th-tech-camp-day/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_d6c458274c88",
+          "title": "Agoda and OpenAI Bring AI Learning to Life a ... Digital travel platform Agoda hosted the 12th edition of Agoda Tech Camp Day on 5–6 November, welcomin ... November 6, 2026 / Sustainability",
+          "url": "https://www.agoda.com/press/agoda-12th-tech-camp-day/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-09T05:51:42.005080Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_d6c458274c88",
+          "title": "Agoda and OpenAI Bring AI Learning to Life a ... Digital travel platform Agoda hosted the 12th edition of Agoda Tech Camp Day on 5–6 November, welcomin ... November 6, 2026 / Sustainability",
+          "url": "https://www.agoda.com/press/agoda-12th-tech-camp-day/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-09T05:51:42.005080Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
+      "primary_item": {
+        "id": "hotelitem_d6c458274c88",
+        "title": "Agoda and OpenAI Bring AI Learning to Life a ... Digital travel platform Agoda hosted the 12th edition of Agoda Tech Camp Day on 5–6 November, welcomin ... November 6, 2026 / Sustainability",
+        "url": "https://www.agoda.com/press/agoda-12th-tech-camp-day/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_cff731c4d16e",
+      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-09T05:51:42.005080Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-09T05:51:42.005080Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-09T05:51:42.005080Z",
+      "latest_at": "2026-12-09T05:51:42.005080Z",
+      "primary_item": {
+        "id": "hotelitem_cff731c4d16e",
+        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
         "source": "Agoda",
         "source_name": "Agoda"
       }
