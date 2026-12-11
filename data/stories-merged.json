@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:43:57.420634Z",
+  "generated_at": "2026-12-11T05:55:39.505256Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9759,
-      "importance": 0.5644,
-      "importance_score": 0.9759,
+      "score": 0.9704,
+      "importance": 0.5606,
+      "importance_score": 0.9704,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8219,
+        "recency": 0.8032,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -60,6 +60,124 @@
         "url": "https://www.traveldaily.cn/article/191103",
         "source": "环球旅讯 TravelDaily",
         "source_name": "环球旅讯 TravelDaily"
+      }
+    },
+    {
+      "story_id": "story_eba8835b0fba",
+      "title": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
+      "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/",
+      "primary_url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/",
+      "source": "Hotel Dive",
+      "source_name": "Hotel Dive",
+      "sources": [
+        {
+          "id": "hotelitem_eba8835b0fba",
+          "title": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
+          "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/",
+          "source": "Hotel Dive",
+          "source_name": "Hotel Dive",
+          "site_id": "hoteldive",
+          "published_at": "2026-12-10T21:17:53Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Dive"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_eba8835b0fba",
+          "title": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
+          "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/",
+          "source": "Hotel Dive",
+          "source_name": "Hotel Dive",
+          "site_id": "hoteldive",
+          "published_at": "2026-12-10T21:17:53Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9535,
+      "importance": 0.5984,
+      "importance_score": 0.9535,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.992,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T21:17:53Z",
+      "latest_at": "2026-12-10T21:17:53Z",
+      "primary_item": {
+        "id": "hotelitem_eba8835b0fba",
+        "title": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
+        "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/",
+        "source": "Hotel Dive",
+        "source_name": "Hotel Dive"
+      }
+    },
+    {
+      "story_id": "story_9f1fdfc93f0e",
+      "title": "Hilton hotel in Houston reopens after renovation",
+      "url": "https://www.hoteldive.com/news/houston-hilton-hotel-reopens-after-renovation/876939/",
+      "primary_url": "https://www.hoteldive.com/news/houston-hilton-hotel-reopens-after-renovation/876939/",
+      "source": "Hotel Dive",
+      "source_name": "Hotel Dive",
+      "sources": [
+        {
+          "id": "hotelitem_9f1fdfc93f0e",
+          "title": "Hilton hotel in Houston reopens after renovation",
+          "url": "https://www.hoteldive.com/news/houston-hilton-hotel-reopens-after-renovation/876939/",
+          "source": "Hotel Dive",
+          "source_name": "Hotel Dive",
+          "site_id": "hoteldive",
+          "published_at": "2026-12-10T14:23:17Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Dive"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_9f1fdfc93f0e",
+          "title": "Hilton hotel in Houston reopens after renovation",
+          "url": "https://www.hoteldive.com/news/houston-hilton-hotel-reopens-after-renovation/876939/",
+          "source": "Hotel Dive",
+          "source_name": "Hotel Dive",
+          "site_id": "hoteldive",
+          "published_at": "2026-12-10T14:23:17Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9522,
+      "importance": 0.5971,
+      "importance_score": 0.9522,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9856,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T14:23:17Z",
+      "latest_at": "2026-12-10T14:23:17Z",
+      "primary_item": {
+        "id": "hotelitem_9f1fdfc93f0e",
+        "title": "Hilton hotel in Houston reopens after renovation",
+        "url": "https://www.hoteldive.com/news/houston-hilton-hotel-reopens-after-renovation/876939/",
+        "source": "Hotel Dive",
+        "source_name": "Hotel Dive"
       }
     },
     {
@@ -97,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9408,
-      "importance": 0.5853,
-      "importance_score": 0.9408,
+      "score": 0.9372,
+      "importance": 0.5815,
+      "importance_score": 0.9372,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9264,
+        "recency": 0.9077,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9407,
-      "importance": 0.5852,
-      "importance_score": 0.9407,
+      "score": 0.9371,
+      "importance": 0.5815,
+      "importance_score": 0.9371,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9261,
+        "recency": 0.9074,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9373,
-      "importance": 0.5972,
-      "importance_score": 0.9373,
+      "score": 0.9337,
+      "importance": 0.5935,
+      "importance_score": 0.9337,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9674,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9373,
-      "importance": 0.5972,
-      "importance_score": 0.9373,
+      "score": 0.9337,
+      "importance": 0.5935,
+      "importance_score": 0.9337,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9862,
+        "recency": 0.9675,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -333,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9372,
-      "importance": 0.5971,
-      "importance_score": 0.9372,
+      "score": 0.9336,
+      "importance": 0.5934,
+      "importance_score": 0.9336,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9855,
+        "recency": 0.9668,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -355,124 +473,6 @@
         "url": "https://boutiquehotelnews.com/upcoming-webinar/what-happens-when-guest-expectations-move-faster-than-operations-sponsored-by-agilysys-february-1-1400-1500-gmt/?utm_source=rss&utm_medium=rss&utm_campaign=what-happens-when-guest-expectations-move-faster-than-operations-sponsored-by-agilysys-february-1-1400-1500-gmt",
         "source": "Boutique Hotel News",
         "source_name": "Boutique Hotel News"
-      }
-    },
-    {
-      "story_id": "story_703e4c7d7971",
-      "title": "Food Waste Reality: Why Managing Food Waste at the Dumpster Is Already Too Late",
-      "url": "https://lodgingmagazine.com/food-waste-reality-why-managing-food-waste-at-the-dumpster-is-already-too-late/",
-      "primary_url": "https://lodgingmagazine.com/food-waste-reality-why-managing-food-waste-at-the-dumpster-is-already-too-late/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_703e4c7d7971",
-          "title": "Food Waste Reality: Why Managing Food Waste at the Dumpster Is Already Too Late",
-          "url": "https://lodgingmagazine.com/food-waste-reality-why-managing-food-waste-at-the-dumpster-is-already-too-late/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-07T15:52:55Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_703e4c7d7971",
-          "title": "Food Waste Reality: Why Managing Food Waste at the Dumpster Is Already Too Late",
-          "url": "https://lodgingmagazine.com/food-waste-reality-why-managing-food-waste-at-the-dumpster-is-already-too-late/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-07T15:52:55Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9282,
-      "importance": 0.5878,
-      "importance_score": 0.9282,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.939,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-07T15:52:55Z",
-      "latest_at": "2026-12-07T15:52:55Z",
-      "primary_item": {
-        "id": "hotelitem_703e4c7d7971",
-        "title": "Food Waste Reality: Why Managing Food Waste at the Dumpster Is Already Too Late",
-        "url": "https://lodgingmagazine.com/food-waste-reality-why-managing-food-waste-at-the-dumpster-is-already-too-late/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_019dac4df626",
-      "title": "Sheraton Raleigh to convert under Westin brand following renovation",
-      "url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
-      "primary_url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
-      "source": "Hotel Dive",
-      "source_name": "Hotel Dive",
-      "sources": [
-        {
-          "id": "hotelitem_019dac4df626",
-          "title": "Sheraton Raleigh to convert under Westin brand following renovation",
-          "url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-03T14:45:20Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Dive"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_019dac4df626",
-          "title": "Sheraton Raleigh to convert under Westin brand following renovation",
-          "url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-03T14:45:20Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9259,
-      "importance": 0.5698,
-      "importance_score": 0.9259,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8491,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-03T14:45:20Z",
-      "latest_at": "2026-12-03T14:45:20Z",
-      "primary_item": {
-        "id": "hotelitem_019dac4df626",
-        "title": "Sheraton Raleigh to convert under Westin brand following renovation",
-        "url": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
-        "source": "Hotel Dive",
-        "source_name": "Hotel Dive"
       }
     },
     {
@@ -510,14 +510,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9202,
-      "importance": 0.5656,
-      "importance_score": 0.9202,
+      "score": 0.9147,
+      "importance": 0.5619,
+      "importance_score": 0.9147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.828,
+        "recency": 0.8093,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -569,14 +569,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.92,
-      "importance": 0.5655,
-      "importance_score": 0.92,
+      "score": 0.9146,
+      "importance": 0.5618,
+      "importance_score": 0.9146,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8276,
+        "recency": 0.8089,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -628,14 +628,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9085,
-      "importance": 0.5576,
-      "importance_score": 0.9085,
+      "score": 0.903,
+      "importance": 0.5539,
+      "importance_score": 0.903,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7882,
+        "recency": 0.7695,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -687,14 +687,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8927,
-      "importance": 0.5077,
-      "importance_score": 0.8927,
+      "score": 0.8872,
+      "importance": 0.5039,
+      "importance_score": 0.8872,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5384,
+        "recency": 0.5197,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -712,62 +712,81 @@
       }
     },
     {
-      "story_id": "story_8f3790f233b3",
-      "title": "洲际酒店及度假村与北京天桥艺术中心达成合作",
-      "url": "https://www.pinchain.com/article/353999",
-      "primary_url": "https://www.pinchain.com/article/353999",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
+      "story_id": "story_ca4fc0af45b4",
+      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "source": "Agoda",
+      "source_name": "Agoda",
       "sources": [
         {
-          "id": "hotelitem_8f3790f233b3",
-          "title": "洲际酒店及度假村与北京天桥艺术中心达成合作",
-          "url": "https://www.pinchain.com/article/353999",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-10T06:56:52Z"
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-11T05:55:39.505256Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-11T05:55:39.505256Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "品橙旅游"
+        "Agoda"
       ],
       "items": [
         {
-          "id": "hotelitem_8f3790f233b3",
-          "title": "洲际酒店及度假村与北京天桥艺术中心达成合作",
-          "url": "https://www.pinchain.com/article/353999",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-10T06:56:52Z"
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-11T05:55:39.505256Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-11T05:55:39.505256Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8845,
-      "importance": 0.5995,
-      "importance_score": 0.8845,
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8625,
+      "importance": 0.625,
+      "importance_score": 0.8625,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9974,
-        "story_heat": 0.0
+        "recency": 1.0,
+        "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
+        "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T06:56:52Z",
-      "latest_at": "2026-12-10T06:56:52Z",
+      "earliest_at": "2026-12-11T05:55:39.505256Z",
+      "latest_at": "2026-12-11T05:55:39.505256Z",
       "primary_item": {
-        "id": "hotelitem_8f3790f233b3",
-        "title": "洲际酒店及度假村与北京天桥艺术中心达成合作",
-        "url": "https://www.pinchain.com/article/353999",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
+        "id": "hotelitem_cff731c4d16e",
+        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
@@ -785,7 +804,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-10T09:43:57.420634Z"
+          "published_at": "2026-12-11T05:55:39.505256Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -794,7 +813,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-10T09:43:57.420634Z"
+          "published_at": "2026-12-11T05:55:39.505256Z"
         }
       ],
       "source_count": 2,
@@ -809,7 +828,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-10T09:43:57.420634Z"
+          "published_at": "2026-12-11T05:55:39.505256Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -818,7 +837,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-10T09:43:57.420634Z"
+          "published_at": "2026-12-11T05:55:39.505256Z"
         }
       ],
       "item_count": 2,
@@ -838,73 +857,14 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T09:43:57.420634Z",
-      "latest_at": "2026-12-10T09:43:57.420634Z",
+      "earliest_at": "2026-12-11T05:55:39.505256Z",
+      "latest_at": "2026-12-11T05:55:39.505256Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
         "url": "https://www.chinahotel.org.cn/articles/17408",
         "source": "中国饭店协会",
         "source_name": "中国饭店协会"
-      }
-    },
-    {
-      "story_id": "story_1a583ee56a57",
-      "title": "阿布扎比ADIA与新世界发展洽谈出售尖沙咀凯悦酒店权益",
-      "url": "https://www.meadin.com/jd/305385.html",
-      "primary_url": "https://www.meadin.com/jd/305385.html",
-      "source": "迈点研究院",
-      "source_name": "迈点研究院",
-      "sources": [
-        {
-          "id": "hotelitem_1a583ee56a57",
-          "title": "阿布扎比ADIA与新世界发展洽谈出售尖沙咀凯悦酒店权益",
-          "url": "https://www.meadin.com/jd/305385.html",
-          "source": "迈点研究院",
-          "source_name": "迈点研究院",
-          "site_id": "meadin",
-          "published_at": "2026-12-10T09:43:57.420634Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "迈点研究院"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_1a583ee56a57",
-          "title": "阿布扎比ADIA与新世界发展洽谈出售尖沙咀凯悦酒店权益",
-          "url": "https://www.meadin.com/jd/305385.html",
-          "source": "迈点研究院",
-          "source_name": "迈点研究院",
-          "site_id": "meadin",
-          "published_at": "2026-12-10T09:43:57.420634Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.86,
-      "importance": 0.6,
-      "importance_score": 0.86,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T09:43:57.420634Z",
-      "latest_at": "2026-12-10T09:43:57.420634Z",
-      "primary_item": {
-        "id": "hotelitem_1a583ee56a57",
-        "title": "阿布扎比ADIA与新世界发展洽谈出售尖沙咀凯悦酒店权益",
-        "url": "https://www.meadin.com/jd/305385.html",
-        "source": "迈点研究院",
-        "source_name": "迈点研究院"
       }
     },
     {
@@ -942,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8573,
-      "importance": 0.592,
-      "importance_score": 0.8573,
+      "score": 0.8537,
+      "importance": 0.5882,
+      "importance_score": 0.8537,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9598,
+        "recency": 0.9412,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1001,14 +961,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8573,
-      "importance": 0.592,
-      "importance_score": 0.8573,
+      "score": 0.8537,
+      "importance": 0.5883,
+      "importance_score": 0.8537,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9602,
+        "recency": 0.9415,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1060,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.853,
-      "importance": 0.5875,
-      "importance_score": 0.853,
+      "score": 0.8494,
+      "importance": 0.5838,
+      "importance_score": 0.8494,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9376,
+        "recency": 0.9189,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1082,6 +1042,183 @@
         "url": "https://www.hoteldive.com/news/equinox-golf-resort-spa-vermont-sold/876533/",
         "source": "Hotel Dive",
         "source_name": "Hotel Dive"
+      }
+    },
+    {
+      "story_id": "story_3b75b96b64f2",
+      "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
+      "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
+      "primary_url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
+      "sources": [
+        {
+          "id": "hotelitem_3b75b96b64f2",
+          "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
+          "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T15:48:11Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Lodging Magazine"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_3b75b96b64f2",
+          "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
+          "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T15:48:11Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8475,
+      "importance": 0.5974,
+      "importance_score": 0.8475,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9869,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T15:48:11Z",
+      "latest_at": "2026-12-10T15:48:11Z",
+      "primary_item": {
+        "id": "hotelitem_3b75b96b64f2",
+        "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
+        "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
+      }
+    },
+    {
+      "story_id": "story_92eea4f0055b",
+      "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+      "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+      "primary_url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
+      "sources": [
+        {
+          "id": "hotelitem_92eea4f0055b",
+          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:32:41Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Lodging Magazine"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_92eea4f0055b",
+          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:32:41Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8473,
+      "importance": 0.5972,
+      "importance_score": 0.8473,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9858,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T14:32:41Z",
+      "latest_at": "2026-12-10T14:32:41Z",
+      "primary_item": {
+        "id": "hotelitem_92eea4f0055b",
+        "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+        "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
+      }
+    },
+    {
+      "story_id": "story_423860f4a6f4",
+      "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
+      "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
+      "primary_url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
+      "sources": [
+        {
+          "id": "hotelitem_423860f4a6f4",
+          "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
+          "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:43:47Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Lodging Magazine"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_423860f4a6f4",
+          "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
+          "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:43:47Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8473,
+      "importance": 0.5972,
+      "importance_score": 0.8473,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9859,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T14:43:47Z",
+      "latest_at": "2026-12-10T14:43:47Z",
+      "primary_item": {
+        "id": "hotelitem_423860f4a6f4",
+        "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
+        "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
       }
     },
     {
@@ -1119,14 +1256,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8508,
-      "importance": 0.5853,
-      "importance_score": 0.8508,
+      "score": 0.8472,
+      "importance": 0.5816,
+      "importance_score": 0.8472,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9265,
+        "recency": 0.9078,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1141,6 +1278,124 @@
         "url": "https://insights.ehotelier.com/global-news/2026/12/07/india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event/?utm_source=rss&utm_medium=rss&utm_campaign=india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event",
         "source": "eHotelier",
         "source_name": "eHotelier"
+      }
+    },
+    {
+      "story_id": "story_b0a591a59cfe",
+      "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
+      "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
+      "primary_url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
+      "sources": [
+        {
+          "id": "hotelitem_b0a591a59cfe",
+          "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
+          "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:19:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Lodging Magazine"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_b0a591a59cfe",
+          "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
+          "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:19:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8472,
+      "importance": 0.5971,
+      "importance_score": 0.8472,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9856,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T14:19:38Z",
+      "latest_at": "2026-12-10T14:19:38Z",
+      "primary_item": {
+        "id": "hotelitem_b0a591a59cfe",
+        "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
+        "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
+      }
+    },
+    {
+      "story_id": "story_5833c7417349",
+      "title": "Mixed-use hotel and extended stay London project secures £90 million loan",
+      "url": "https://boutiquehotelnews.com/news/finance-and-investment/hotel-extended-stay-london-loan/?utm_source=rss&utm_medium=rss&utm_campaign=hotel-extended-stay-london-loan",
+      "primary_url": "https://boutiquehotelnews.com/news/finance-and-investment/hotel-extended-stay-london-loan/?utm_source=rss&utm_medium=rss&utm_campaign=hotel-extended-stay-london-loan",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_5833c7417349",
+          "title": "Mixed-use hotel and extended stay London project secures £90 million loan",
+          "url": "https://boutiquehotelnews.com/news/finance-and-investment/hotel-extended-stay-london-loan/?utm_source=rss&utm_medium=rss&utm_campaign=hotel-extended-stay-london-loan",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-10T12:52:08Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_5833c7417349",
+          "title": "Mixed-use hotel and extended stay London project secures £90 million loan",
+          "url": "https://boutiquehotelnews.com/news/finance-and-investment/hotel-extended-stay-london-loan/?utm_source=rss&utm_medium=rss&utm_campaign=hotel-extended-stay-london-loan",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-10T12:52:08Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.847,
+      "importance": 0.5968,
+      "importance_score": 0.847,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9842,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T12:52:08Z",
+      "latest_at": "2026-12-10T12:52:08Z",
+      "primary_item": {
+        "id": "hotelitem_5833c7417349",
+        "title": "Mixed-use hotel and extended stay London project secures £90 million loan",
+        "url": "https://boutiquehotelnews.com/news/finance-and-investment/hotel-extended-stay-london-loan/?utm_source=rss&utm_medium=rss&utm_campaign=hotel-extended-stay-london-loan",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
       }
     },
     {
@@ -1178,14 +1433,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8475,
-      "importance": 0.5974,
-      "importance_score": 0.8475,
+      "score": 0.8439,
+      "importance": 0.5937,
+      "importance_score": 0.8439,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.987,
+        "recency": 0.9683,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1237,14 +1492,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8475,
-      "importance": 0.5974,
-      "importance_score": 0.8475,
+      "score": 0.8439,
+      "importance": 0.5937,
+      "importance_score": 0.8439,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9872,
+        "recency": 0.9685,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1296,14 +1551,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8473,
-      "importance": 0.5972,
-      "importance_score": 0.8473,
+      "score": 0.8437,
+      "importance": 0.5935,
+      "importance_score": 0.8437,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9675,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1318,65 +1573,6 @@
         "url": "https://boutiquehotelnews.com/upcoming-webinar/the-economics-of-hybrid-and-micro-hotels-may-17-1400-1500-bst/?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-hybrid-and-micro-hotels-may-17-1400-1500-bst",
         "source": "Boutique Hotel News",
         "source_name": "Boutique Hotel News"
-      }
-    },
-    {
-      "story_id": "story_adc7cf599983",
-      "title": "Sonesta Adds to Houston Portfolio With Newest Red Lion Inn & Suites",
-      "url": "https://lodgingmagazine.com/sonesta-adds-to-houston-portfolio-with-newest-red-lion-inn-suites/",
-      "primary_url": "https://lodgingmagazine.com/sonesta-adds-to-houston-portfolio-with-newest-red-lion-inn-suites/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_adc7cf599983",
-          "title": "Sonesta Adds to Houston Portfolio With Newest Red Lion Inn & Suites",
-          "url": "https://lodgingmagazine.com/sonesta-adds-to-houston-portfolio-with-newest-red-lion-inn-suites/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-07T15:23:56Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_adc7cf599983",
-          "title": "Sonesta Adds to Houston Portfolio With Newest Red Lion Inn & Suites",
-          "url": "https://lodgingmagazine.com/sonesta-adds-to-houston-portfolio-with-newest-red-lion-inn-suites/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-07T15:23:56Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8382,
-      "importance": 0.5877,
-      "importance_score": 0.8382,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9386,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-07T15:23:56Z",
-      "latest_at": "2026-12-07T15:23:56Z",
-      "primary_item": {
-        "id": "hotelitem_adc7cf599983",
-        "title": "Sonesta Adds to Houston Portfolio With Newest Red Lion Inn & Suites",
-        "url": "https://lodgingmagazine.com/sonesta-adds-to-houston-portfolio-with-newest-red-lion-inn-suites/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
       }
     },
     {
@@ -1414,14 +1610,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8378,
-      "importance": 0.5718,
-      "importance_score": 0.8378,
+      "score": 0.8338,
+      "importance": 0.5681,
+      "importance_score": 0.8338,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.859,
+        "recency": 0.8403,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1436,65 +1632,6 @@
         "url": "https://insights.ehotelier.com/insights/2026/12/04/souma-hotel-in-lima-embodying-the-heart-of-modern-lifestyle-hotels/?utm_source=rss&utm_medium=rss&utm_campaign=souma-hotel-in-lima-embodying-the-heart-of-modern-lifestyle-hotels",
         "source": "eHotelier",
         "source_name": "eHotelier"
-      }
-    },
-    {
-      "story_id": "story_377e9c5b98cf",
-      "title": "Rosso Capital joins AssetStone as shareholder",
-      "url": "https://boutiquehotelnews.com/news/finance-and-investment/rosso-capital-assetstone/?utm_source=rss&utm_medium=rss&utm_campaign=rosso-capital-assetstone",
-      "primary_url": "https://boutiquehotelnews.com/news/finance-and-investment/rosso-capital-assetstone/?utm_source=rss&utm_medium=rss&utm_campaign=rosso-capital-assetstone",
-      "source": "Boutique Hotel News",
-      "source_name": "Boutique Hotel News",
-      "sources": [
-        {
-          "id": "hotelitem_377e9c5b98cf",
-          "title": "Rosso Capital joins AssetStone as shareholder",
-          "url": "https://boutiquehotelnews.com/news/finance-and-investment/rosso-capital-assetstone/?utm_source=rss&utm_medium=rss&utm_campaign=rosso-capital-assetstone",
-          "source": "Boutique Hotel News",
-          "source_name": "Boutique Hotel News",
-          "site_id": "boutiquehotel",
-          "published_at": "2026-12-07T11:52:19Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Boutique Hotel News"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_377e9c5b98cf",
-          "title": "Rosso Capital joins AssetStone as shareholder",
-          "url": "https://boutiquehotelnews.com/news/finance-and-investment/rosso-capital-assetstone/?utm_source=rss&utm_medium=rss&utm_campaign=rosso-capital-assetstone",
-          "source": "Boutique Hotel News",
-          "source_name": "Boutique Hotel News",
-          "site_id": "boutiquehotel",
-          "published_at": "2026-12-07T11:52:19Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8375,
-      "importance": 0.5871,
-      "importance_score": 0.8375,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9353,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-07T11:52:19Z",
-      "latest_at": "2026-12-07T11:52:19Z",
-      "primary_item": {
-        "id": "hotelitem_377e9c5b98cf",
-        "title": "Rosso Capital joins AssetStone as shareholder",
-        "url": "https://boutiquehotelnews.com/news/finance-and-investment/rosso-capital-assetstone/?utm_source=rss&utm_medium=rss&utm_campaign=rosso-capital-assetstone",
-        "source": "Boutique Hotel News",
-        "source_name": "Boutique Hotel News"
       }
     },
     {
@@ -1532,14 +1669,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8372,
-      "importance": 0.5711,
-      "importance_score": 0.8372,
+      "score": 0.8328,
+      "importance": 0.5674,
+      "importance_score": 0.8328,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8557,
+        "recency": 0.837,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1554,65 +1691,6 @@
         "url": "https://www.hotelmanagement.net/resource/established-virginia-hotel-offers-strong-cash-flow-growth-opportunities",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
-      }
-    },
-    {
-      "story_id": "story_ef7c4bb04ddc",
-      "title": "Extended Stay America makes franchise leadership changes",
-      "url": "https://www.hoteldive.com/news/extended-stay-america-appoints-franchise-leaders/876261/",
-      "primary_url": "https://www.hoteldive.com/news/extended-stay-america-appoints-franchise-leaders/876261/",
-      "source": "Hotel Dive",
-      "source_name": "Hotel Dive",
-      "sources": [
-        {
-          "id": "hotelitem_ef7c4bb04ddc",
-          "title": "Extended Stay America makes franchise leadership changes",
-          "url": "https://www.hoteldive.com/news/extended-stay-america-appoints-franchise-leaders/876261/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-03T14:47:07Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Dive"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_ef7c4bb04ddc",
-          "title": "Extended Stay America makes franchise leadership changes",
-          "url": "https://www.hoteldive.com/news/extended-stay-america-appoints-franchise-leaders/876261/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-03T14:47:07Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8359,
-      "importance": 0.5698,
-      "importance_score": 0.8359,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8491,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-03T14:47:07Z",
-      "latest_at": "2026-12-03T14:47:07Z",
-      "primary_item": {
-        "id": "hotelitem_ef7c4bb04ddc",
-        "title": "Extended Stay America makes franchise leadership changes",
-        "url": "https://www.hoteldive.com/news/extended-stay-america-appoints-franchise-leaders/876261/",
-        "source": "Hotel Dive",
-        "source_name": "Hotel Dive"
       }
     },
     {
@@ -1650,14 +1728,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8175,
-      "importance": 0.6,
-      "importance_score": 0.8175,
+      "score": 0.8139,
+      "importance": 0.5962,
+      "importance_score": 0.8139,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9999,
+        "recency": 0.9812,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1709,14 +1787,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8171,
-      "importance": 0.5996,
-      "importance_score": 0.8171,
+      "score": 0.8135,
+      "importance": 0.5959,
+      "importance_score": 0.8135,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.998,
+        "recency": 0.9793,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1731,65 +1809,6 @@
         "url": "https://www.pinchain.com/article/353997",
         "source": "品橙旅游",
         "source_name": "品橙旅游"
-      }
-    },
-    {
-      "story_id": "story_74b14c5525a2",
-      "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-      "primary_url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_74b14c5525a2",
-          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-10T09:43:57.420634Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_74b14c5525a2",
-          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-10T09:43:57.420634Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T09:43:57.420634Z",
-      "latest_at": "2026-12-10T09:43:57.420634Z",
-      "primary_item": {
-        "id": "hotelitem_74b14c5525a2",
-        "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-        "source": "Agoda",
-        "source_name": "Agoda"
       }
     }
   ]
