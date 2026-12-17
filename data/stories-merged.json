@@ -1,8 +1,67 @@
 {
-  "generated_at": "2026-12-17T00:12:33.397751Z",
+  "generated_at": "2026-12-17T05:59:48.715859Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
+    {
+      "story_id": "story_1b828149b584",
+      "title": "途牛2026年三季度财报：净收入保持同比增长",
+      "url": "https://www.pinchain.com/article/354181",
+      "primary_url": "https://www.pinchain.com/article/354181",
+      "source": "品橙旅游",
+      "source_name": "品橙旅游",
+      "sources": [
+        {
+          "id": "hotelitem_1b828149b584",
+          "title": "途牛2026年三季度财报：净收入保持同比增长",
+          "url": "https://www.pinchain.com/article/354181",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-17T01:54:36Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "品橙旅游"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_1b828149b584",
+          "title": "途牛2026年三季度财报：净收入保持同比增长",
+          "url": "https://www.pinchain.com/article/354181",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-17T01:54:36Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 1.0,
+      "importance": 0.5992,
+      "importance_score": 1.0,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9962,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-17T01:54:36Z",
+      "latest_at": "2026-12-17T01:54:36Z",
+      "primary_item": {
+        "id": "hotelitem_1b828149b584",
+        "title": "途牛2026年三季度财报：净收入保持同比增长",
+        "url": "https://www.pinchain.com/article/354181",
+        "source": "品橙旅游",
+        "source_name": "品橙旅游"
+      }
+    },
     {
       "story_id": "story_4c69ddb482c0",
       "title": "Marriott taps execs to lead restructured tech, commercial operations",
@@ -38,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9541,
-      "importance": 0.5991,
-      "importance_score": 0.9541,
+      "score": 0.9531,
+      "importance": 0.598,
+      "importance_score": 0.9531,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9955,
+        "recency": 0.9901,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -97,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9377,
-      "importance": 0.5976,
-      "importance_score": 0.9377,
+      "score": 0.9367,
+      "importance": 0.5966,
+      "importance_score": 0.9367,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9882,
+        "recency": 0.9828,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9328,
-      "importance": 0.535,
-      "importance_score": 0.9328,
+      "score": 0.9312,
+      "importance": 0.534,
+      "importance_score": 0.9312,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6751,
+        "recency": 0.6698,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9266,
-      "importance": 0.5965,
-      "importance_score": 0.9266,
+      "score": 0.9256,
+      "importance": 0.5954,
+      "importance_score": 0.9256,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9826,
+        "recency": 0.9772,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9178,
-      "importance": 0.577,
-      "importance_score": 0.9178,
+      "score": 0.9168,
+      "importance": 0.5759,
+      "importance_score": 0.9168,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8849,
+        "recency": 0.8795,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -333,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9169,
-      "importance": 0.5761,
-      "importance_score": 0.9169,
+      "score": 0.9159,
+      "importance": 0.575,
+      "importance_score": 0.9159,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8804,
+        "recency": 0.8751,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -392,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9164,
-      "importance": 0.5755,
-      "importance_score": 0.9164,
+      "score": 0.9153,
+      "importance": 0.5744,
+      "importance_score": 0.9153,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8775,
+        "recency": 0.8721,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -451,14 +510,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.906,
-      "importance": 0.5559,
-      "importance_score": 0.906,
+      "score": 0.9044,
+      "importance": 0.5549,
+      "importance_score": 0.9044,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7797,
+        "recency": 0.7743,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -510,14 +569,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9059,
-      "importance": 0.5559,
-      "importance_score": 0.9059,
+      "score": 0.9043,
+      "importance": 0.5548,
+      "importance_score": 0.9043,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7794,
+        "recency": 0.774,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -532,6 +591,65 @@
         "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
         "source": "eHotelier",
         "source_name": "eHotelier"
+      }
+    },
+    {
+      "story_id": "story_58f4c3d88efa",
+      "title": "雅高瑞享进驻杭州钱江新城，以国际五钻标准打造成杭州标杆",
+      "url": "https://www.traveldaily.cn/article/191178",
+      "primary_url": "https://www.traveldaily.cn/article/191178",
+      "source": "环球旅讯 TravelDaily",
+      "source_name": "环球旅讯 TravelDaily",
+      "sources": [
+        {
+          "id": "hotelitem_58f4c3d88efa",
+          "title": "雅高瑞享进驻杭州钱江新城，以国际五钻标准打造成杭州标杆",
+          "url": "https://www.traveldaily.cn/article/191178",
+          "source": "环球旅讯 TravelDaily",
+          "source_name": "环球旅讯 TravelDaily",
+          "site_id": "traveldaily",
+          "published_at": "2026-12-17T11:29:02Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "环球旅讯 TravelDaily"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_58f4c3d88efa",
+          "title": "雅高瑞享进驻杭州钱江新城，以国际五钻标准打造成杭州标杆",
+          "url": "https://www.traveldaily.cn/article/191178",
+          "source": "环球旅讯 TravelDaily",
+          "source_name": "环球旅讯 TravelDaily",
+          "site_id": "traveldaily",
+          "published_at": "2026-12-17T11:29:02Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8775,
+      "importance": 0.6,
+      "importance_score": 0.8775,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-17T11:29:02Z",
+      "latest_at": "2026-12-17T11:29:02Z",
+      "primary_item": {
+        "id": "hotelitem_58f4c3d88efa",
+        "title": "雅高瑞享进驻杭州钱江新城，以国际五钻标准打造成杭州标杆",
+        "url": "https://www.traveldaily.cn/article/191178",
+        "source": "环球旅讯 TravelDaily",
+        "source_name": "环球旅讯 TravelDaily"
       }
     },
     {
@@ -569,14 +687,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.877,
-      "importance": 0.5362,
-      "importance_score": 0.877,
+      "score": 0.8754,
+      "importance": 0.5351,
+      "importance_score": 0.8754,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6808,
+        "recency": 0.6755,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -628,14 +746,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8654,
-      "importance": 0.5283,
-      "importance_score": 0.8654,
+      "score": 0.8638,
+      "importance": 0.5272,
+      "importance_score": 0.8638,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6414,
+        "recency": 0.6361,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -650,6 +768,84 @@
         "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
+      }
+    },
+    {
+      "story_id": "story_ca4fc0af45b4",
+      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-17T05:59:48.715859Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-17T05:59:48.715859Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-17T05:59:48.715859Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-17T05:59:48.715859Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8625,
+      "importance": 0.625,
+      "importance_score": 0.8625,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-17T05:59:48.715859Z",
+      "latest_at": "2026-12-17T05:59:48.715859Z",
+      "primary_item": {
+        "id": "hotelitem_cff731c4d16e",
+        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
@@ -687,14 +883,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8632,
-      "importance": 0.5982,
-      "importance_score": 0.8632,
+      "score": 0.8622,
+      "importance": 0.5971,
+      "importance_score": 0.8622,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9908,
+        "recency": 0.9854,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -712,61 +908,61 @@
       }
     },
     {
-      "story_id": "story_ca4fc0af45b4",
-      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-      "source": "Agoda",
-      "source_name": "Agoda",
+      "story_id": "story_c7c15b7680c9",
+      "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
+      "url": "https://www.chinahotel.org.cn/articles/17408",
+      "primary_url": "https://www.chinahotel.org.cn/articles/17408",
+      "source": "中国饭店协会",
+      "source_name": "中国饭店协会",
       "sources": [
         {
-          "id": "hotelitem_cff731c4d16e",
-          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
+          "id": "hotelitem_d4370964909c",
+          "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
+          "url": "https://www.chinahotel.org.cn/articles/17408",
+          "source": "中国饭店协会",
+          "source_name": "中国饭店协会",
+          "site_id": "chinahotel",
+          "published_at": "2026-12-17T05:59:48.715859Z"
         },
         {
-          "id": "hotelitem_ca4fc0af45b4",
-          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
+          "id": "hotelitem_c7c15b7680c9",
+          "title": "绿色饭店 | 2026年第一批国家标准绿色饭店名单公布 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007) 在全国组织开展国家标准绿色饭店的评定工作。现公布2026年第一批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
+          "url": "https://www.chinahotel.org.cn/articles/17689",
+          "source": "中国饭店协会",
+          "source_name": "中国饭店协会",
+          "site_id": "chinahotel",
+          "published_at": "2026-12-17T05:59:48.715859Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Agoda"
+        "中国饭店协会"
       ],
       "items": [
         {
-          "id": "hotelitem_cff731c4d16e",
-          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
+          "id": "hotelitem_d4370964909c",
+          "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
+          "url": "https://www.chinahotel.org.cn/articles/17408",
+          "source": "中国饭店协会",
+          "source_name": "中国饭店协会",
+          "site_id": "chinahotel",
+          "published_at": "2026-12-17T05:59:48.715859Z"
         },
         {
-          "id": "hotelitem_ca4fc0af45b4",
-          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
+          "id": "hotelitem_c7c15b7680c9",
+          "title": "绿色饭店 | 2026年第一批国家标准绿色饭店名单公布 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007) 在全国组织开展国家标准绿色饭店的评定工作。现公布2026年第一批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
+          "url": "https://www.chinahotel.org.cn/articles/17689",
+          "source": "中国饭店协会",
+          "source_name": "中国饭店协会",
+          "site_id": "chinahotel",
+          "published_at": "2026-12-17T05:59:48.715859Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8625,
+      "score": 0.86,
       "importance": 0.625,
-      "importance_score": 0.8625,
+      "importance_score": 0.86,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
@@ -779,14 +975,14 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-17T00:12:33.397751Z",
-      "latest_at": "2026-12-17T00:12:33.397751Z",
+      "earliest_at": "2026-12-17T05:59:48.715859Z",
+      "latest_at": "2026-12-17T05:59:48.715859Z",
       "primary_item": {
-        "id": "hotelitem_cff731c4d16e",
-        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-        "source": "Agoda",
-        "source_name": "Agoda"
+        "id": "hotelitem_d4370964909c",
+        "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
+        "url": "https://www.chinahotel.org.cn/articles/17408",
+        "source": "中国饭店协会",
+        "source_name": "中国饭店协会"
       }
     },
     {
@@ -824,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8603,
-      "importance": 0.5951,
-      "importance_score": 0.8603,
+      "score": 0.8593,
+      "importance": 0.5941,
+      "importance_score": 0.8593,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9757,
+        "recency": 0.9704,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -846,84 +1042,6 @@
         "url": "https://insights.ehotelier.com/announcements/2026/12/16/great-hotel-service-starts-before-the-guest-arrives/?utm_source=rss&utm_medium=rss&utm_campaign=great-hotel-service-starts-before-the-guest-arrives",
         "source": "eHotelier",
         "source_name": "eHotelier"
-      }
-    },
-    {
-      "story_id": "story_c7c15b7680c9",
-      "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
-      "url": "https://www.chinahotel.org.cn/articles/17408",
-      "primary_url": "https://www.chinahotel.org.cn/articles/17408",
-      "source": "中国饭店协会",
-      "source_name": "中国饭店协会",
-      "sources": [
-        {
-          "id": "hotelitem_d4370964909c",
-          "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
-          "url": "https://www.chinahotel.org.cn/articles/17408",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-17T00:12:33.397751Z"
-        },
-        {
-          "id": "hotelitem_c7c15b7680c9",
-          "title": "绿色饭店 | 2026年第一批国家标准绿色饭店名单公布 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007) 在全国组织开展国家标准绿色饭店的评定工作。现公布2026年第一批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
-          "url": "https://www.chinahotel.org.cn/articles/17689",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-17T00:12:33.397751Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "中国饭店协会"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_d4370964909c",
-          "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
-          "url": "https://www.chinahotel.org.cn/articles/17408",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-17T00:12:33.397751Z"
-        },
-        {
-          "id": "hotelitem_c7c15b7680c9",
-          "title": "绿色饭店 | 2026年第一批国家标准绿色饭店名单公布 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007) 在全国组织开展国家标准绿色饭店的评定工作。现公布2026年第一批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
-          "url": "https://www.chinahotel.org.cn/articles/17689",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-17T00:12:33.397751Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.86,
-      "importance": 0.625,
-      "importance_score": 0.86,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T00:12:33.397751Z",
-      "latest_at": "2026-12-17T00:12:33.397751Z",
-      "primary_item": {
-        "id": "hotelitem_d4370964909c",
-        "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
-        "url": "https://www.chinahotel.org.cn/articles/17408",
-        "source": "中国饭店协会",
-        "source_name": "中国饭店协会"
       }
     },
     {
@@ -961,14 +1079,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8589,
-      "importance": 0.5937,
-      "importance_score": 0.8589,
+      "score": 0.8579,
+      "importance": 0.5926,
+      "importance_score": 0.8579,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9686,
+        "recency": 0.9632,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1020,14 +1138,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8546,
-      "importance": 0.5892,
-      "importance_score": 0.8546,
+      "score": 0.8536,
+      "importance": 0.5882,
+      "importance_score": 0.8536,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9462,
+        "recency": 0.9409,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1079,14 +1197,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8432,
-      "importance": 0.5929,
-      "importance_score": 0.8432,
+      "score": 0.8421,
+      "importance": 0.5918,
+      "importance_score": 0.8421,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9646,
+        "recency": 0.9592,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1138,14 +1256,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8429,
-      "importance": 0.577,
-      "importance_score": 0.8429,
+      "score": 0.8418,
+      "importance": 0.576,
+      "importance_score": 0.8418,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8852,
+        "recency": 0.8799,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1197,14 +1315,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8391,
-      "importance": 0.5887,
-      "importance_score": 0.8391,
+      "score": 0.838,
+      "importance": 0.5876,
+      "importance_score": 0.838,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9433,
+        "recency": 0.938,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1256,14 +1374,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8386,
-      "importance": 0.5881,
-      "importance_score": 0.8386,
+      "score": 0.8375,
+      "importance": 0.5871,
+      "importance_score": 0.8375,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9407,
+        "recency": 0.9353,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1315,14 +1433,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8271,
-      "importance": 0.5763,
-      "importance_score": 0.8271,
+      "score": 0.8261,
+      "importance": 0.5752,
+      "importance_score": 0.8261,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8813,
+        "recency": 0.8759,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1374,14 +1492,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.827,
-      "importance": 0.5762,
-      "importance_score": 0.827,
+      "score": 0.826,
+      "importance": 0.5751,
+      "importance_score": 0.826,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8809,
+        "recency": 0.8755,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1433,14 +1551,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8228,
-      "importance": 0.5718,
-      "importance_score": 0.8228,
+      "score": 0.8218,
+      "importance": 0.5707,
+      "importance_score": 0.8218,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8589,
+        "recency": 0.8535,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1453,65 +1571,6 @@
         "id": "hotelitem_3b75b96b64f2",
         "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
         "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_92eea4f0055b",
-      "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-      "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-      "primary_url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_92eea4f0055b",
-          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:32:41Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_92eea4f0055b",
-          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:32:41Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8226,
-      "importance": 0.5715,
-      "importance_score": 0.8226,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8577,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T14:32:41Z",
-      "latest_at": "2026-12-10T14:32:41Z",
-      "primary_item": {
-        "id": "hotelitem_92eea4f0055b",
-        "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-        "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
         "source": "Lodging Magazine",
         "source_name": "Lodging Magazine"
       }
@@ -1551,14 +1610,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8226,
-      "importance": 0.5716,
-      "importance_score": 0.8226,
+      "score": 0.8216,
+      "importance": 0.5705,
+      "importance_score": 0.8216,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8579,
+        "recency": 0.8525,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1610,14 +1669,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8225,
-      "importance": 0.5715,
-      "importance_score": 0.8225,
+      "score": 0.8215,
+      "importance": 0.5704,
+      "importance_score": 0.8215,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8575,
+        "recency": 0.8522,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1635,180 +1694,121 @@
       }
     },
     {
-      "story_id": "story_57410a2ece54",
-      "title": "India selected to host WTTC Global Summit 2027, the World’s Most Important Tourism Event",
-      "url": "https://insights.ehotelier.com/global-news/2026/12/07/india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event/?utm_source=rss&utm_medium=rss&utm_campaign=india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event",
-      "primary_url": "https://insights.ehotelier.com/global-news/2026/12/07/india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event/?utm_source=rss&utm_medium=rss&utm_campaign=india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event",
-      "source": "eHotelier",
-      "source_name": "eHotelier",
+      "story_id": "story_92eea4f0055b",
+      "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+      "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+      "primary_url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
       "sources": [
         {
-          "id": "hotelitem_57410a2ece54",
-          "title": "India selected to host WTTC Global Summit 2027, the World’s Most Important Tourism Event",
-          "url": "https://insights.ehotelier.com/global-news/2026/12/07/india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event/?utm_source=rss&utm_medium=rss&utm_campaign=india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event",
-          "source": "eHotelier",
-          "source_name": "eHotelier",
-          "site_id": "ehotelier",
-          "published_at": "2026-12-07T02:19:04Z"
+          "id": "hotelitem_92eea4f0055b",
+          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:32:41Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "eHotelier"
+        "Lodging Magazine"
       ],
       "items": [
         {
-          "id": "hotelitem_57410a2ece54",
-          "title": "India selected to host WTTC Global Summit 2027, the World’s Most Important Tourism Event",
-          "url": "https://insights.ehotelier.com/global-news/2026/12/07/india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event/?utm_source=rss&utm_medium=rss&utm_campaign=india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event",
-          "source": "eHotelier",
-          "source_name": "eHotelier",
-          "site_id": "ehotelier",
-          "published_at": "2026-12-07T02:19:04Z"
+          "id": "hotelitem_92eea4f0055b",
+          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:32:41Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.816,
-      "importance": 0.5559,
-      "importance_score": 0.816,
+      "score": 0.8215,
+      "importance": 0.5705,
+      "importance_score": 0.8215,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7797,
+        "recency": 0.8524,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-07T02:19:04Z",
-      "latest_at": "2026-12-07T02:19:04Z",
+      "earliest_at": "2026-12-10T14:32:41Z",
+      "latest_at": "2026-12-10T14:32:41Z",
       "primary_item": {
-        "id": "hotelitem_57410a2ece54",
-        "title": "India selected to host WTTC Global Summit 2027, the World’s Most Important Tourism Event",
-        "url": "https://insights.ehotelier.com/global-news/2026/12/07/india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event/?utm_source=rss&utm_medium=rss&utm_campaign=india-selected-to-host-wttc-global-summit-2027-the-worlds-most-important-tourism-event",
-        "source": "eHotelier",
-        "source_name": "eHotelier"
+        "id": "hotelitem_92eea4f0055b",
+        "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+        "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
       }
     },
     {
-      "story_id": "story_74b14c5525a2",
-      "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-      "primary_url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-      "source": "Agoda",
-      "source_name": "Agoda",
+      "story_id": "story_764f77568a66",
+      "title": "美团会员可在多家雪场享“快速入园”",
+      "url": "https://www.pinchain.com/article/354182",
+      "primary_url": "https://www.pinchain.com/article/354182",
+      "source": "品橙旅游",
+      "source_name": "品橙旅游",
       "sources": [
         {
-          "id": "hotelitem_74b14c5525a2",
-          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
+          "id": "hotelitem_764f77568a66",
+          "title": "美团会员可在多家雪场享“快速入园”",
+          "url": "https://www.pinchain.com/article/354182",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-17T01:52:15Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Agoda"
+        "品橙旅游"
       ],
       "items": [
         {
-          "id": "hotelitem_74b14c5525a2",
-          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
+          "id": "hotelitem_764f77568a66",
+          "title": "美团会员可在多家雪场享“快速入园”",
+          "url": "https://www.pinchain.com/article/354182",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-17T01:52:15Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
+      "score": 0.8168,
+      "importance": 0.5992,
+      "importance_score": 0.8168,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9962,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-17T00:12:33.397751Z",
-      "latest_at": "2026-12-17T00:12:33.397751Z",
+      "earliest_at": "2026-12-17T01:52:15Z",
+      "latest_at": "2026-12-17T01:52:15Z",
       "primary_item": {
-        "id": "hotelitem_74b14c5525a2",
-        "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_bab64c1bf2d8",
-      "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
-      "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
-      "primary_url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_bab64c1bf2d8",
-          "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_bab64c1bf2d8",
-          "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-17T00:12:33.397751Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T00:12:33.397751Z",
-      "latest_at": "2026-12-17T00:12:33.397751Z",
-      "primary_item": {
-        "id": "hotelitem_bab64c1bf2d8",
-        "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
-        "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
-        "source": "Agoda",
-        "source_name": "Agoda"
+        "id": "hotelitem_764f77568a66",
+        "title": "美团会员可在多家雪场享“快速入园”",
+        "url": "https://www.pinchain.com/article/354182",
+        "source": "品橙旅游",
+        "source_name": "品橙旅游"
       }
     }
   ]
