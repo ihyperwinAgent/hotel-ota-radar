@@ -1,67 +1,8 @@
 {
-  "generated_at": "2026-12-18T00:40:46.654912Z",
+  "generated_at": "2026-12-18T09:43:51.945298Z",
   "window_hours": 1080,
   "total_items": 30,
   "items": [
-    {
-      "story_id": "story_1b828149b584",
-      "title": "途牛2026年三季度财报：净收入保持同比增长",
-      "url": "https://www.pinchain.com/article/354181",
-      "primary_url": "https://www.pinchain.com/article/354181",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
-      "sources": [
-        {
-          "id": "hotelitem_1b828149b584",
-          "title": "途牛2026年三季度财报：净收入保持同比增长",
-          "url": "https://www.pinchain.com/article/354181",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T01:54:36Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "品橙旅游"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_1b828149b584",
-          "title": "途牛2026年三季度财报：净收入保持同比增长",
-          "url": "https://www.pinchain.com/article/354181",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T01:54:36Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 1.0,
-      "importance": 0.5958,
-      "importance_score": 1.0,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9789,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T01:54:36Z",
-      "latest_at": "2026-12-17T01:54:36Z",
-      "primary_item": {
-        "id": "hotelitem_1b828149b584",
-        "title": "途牛2026年三季度财报：净收入保持同比增长",
-        "url": "https://www.pinchain.com/article/354181",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
-      }
-    },
     {
       "story_id": "story_4c69ddb482c0",
       "title": "Marriott taps execs to lead restructured tech, commercial operations",
@@ -97,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9498,
-      "importance": 0.5946,
-      "importance_score": 0.9498,
+      "score": 0.9481,
+      "importance": 0.5929,
+      "importance_score": 0.9481,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9728,
+        "recency": 0.9644,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9333,
-      "importance": 0.5931,
-      "importance_score": 0.9333,
+      "score": 0.9317,
+      "importance": 0.5914,
+      "importance_score": 0.9317,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9655,
+        "recency": 0.9571,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9262,
-      "importance": 0.5305,
-      "importance_score": 0.9262,
+      "score": 0.9237,
+      "importance": 0.5288,
+      "importance_score": 0.9237,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6525,
+        "recency": 0.6441,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9134,
-      "importance": 0.5724,
-      "importance_score": 0.9134,
+      "score": 0.9118,
+      "importance": 0.5708,
+      "importance_score": 0.9118,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8622,
+        "recency": 0.8538,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -333,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9126,
-      "importance": 0.5716,
-      "importance_score": 0.9126,
+      "score": 0.911,
+      "importance": 0.5699,
+      "importance_score": 0.911,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8578,
+        "recency": 0.8494,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -355,65 +296,6 @@
         "url": "https://lodgingmagazine.com/signia-hilton-indianapolis-represents-the-brands-first-hotel-in-the-midwest-and-indianapolis/",
         "source": "Lodging Magazine",
         "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_32cba1e065b7",
-      "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-      "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-      "primary_url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-      "source": "eHotelier",
-      "source_name": "eHotelier",
-      "sources": [
-        {
-          "id": "hotelitem_32cba1e065b7",
-          "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-          "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-          "source": "eHotelier",
-          "source_name": "eHotelier",
-          "site_id": "ehotelier",
-          "published_at": "2026-12-07T01:55:39Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "eHotelier"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_32cba1e065b7",
-          "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-          "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-          "source": "eHotelier",
-          "source_name": "eHotelier",
-          "site_id": "ehotelier",
-          "published_at": "2026-12-07T01:55:39Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8993,
-      "importance": 0.5513,
-      "importance_score": 0.8993,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.7567,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-07T01:55:39Z",
-      "latest_at": "2026-12-07T01:55:39Z",
-      "primary_item": {
-        "id": "hotelitem_32cba1e065b7",
-        "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-        "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-        "source": "eHotelier",
-        "source_name": "eHotelier"
       }
     },
     {
@@ -451,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8993,
-      "importance": 0.5514,
-      "importance_score": 0.8993,
+      "score": 0.8969,
+      "importance": 0.5497,
+      "importance_score": 0.8969,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.757,
+        "recency": 0.7487,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -471,6 +353,65 @@
         "id": "hotelitem_9610c0ab4f78",
         "title": "Radisson Hotel Group unveils the World’s First Radisson Blu Prototype Room in Ho Chi Minh City",
         "url": "https://insights.ehotelier.com/global-news/2026/12/07/radisson-hotel-group-unveils-the-worlds-first-radisson-blu-prototype-room-in-ho-chi-minh-city-2/?utm_source=rss&utm_medium=rss&utm_campaign=radisson-hotel-group-unveils-the-worlds-first-radisson-blu-prototype-room-in-ho-chi-minh-city-2",
+        "source": "eHotelier",
+        "source_name": "eHotelier"
+      }
+    },
+    {
+      "story_id": "story_32cba1e065b7",
+      "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
+      "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
+      "primary_url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
+      "source": "eHotelier",
+      "source_name": "eHotelier",
+      "sources": [
+        {
+          "id": "hotelitem_32cba1e065b7",
+          "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
+          "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
+          "source": "eHotelier",
+          "source_name": "eHotelier",
+          "site_id": "ehotelier",
+          "published_at": "2026-12-07T01:55:39Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "eHotelier"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_32cba1e065b7",
+          "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
+          "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
+          "source": "eHotelier",
+          "source_name": "eHotelier",
+          "site_id": "ehotelier",
+          "published_at": "2026-12-07T01:55:39Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8968,
+      "importance": 0.5497,
+      "importance_score": 0.8968,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.7483,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-07T01:55:39Z",
+      "latest_at": "2026-12-07T01:55:39Z",
+      "primary_item": {
+        "id": "hotelitem_32cba1e065b7",
+        "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
+        "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
         "source": "eHotelier",
         "source_name": "eHotelier"
       }
@@ -510,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8703,
-      "importance": 0.5316,
-      "importance_score": 0.8703,
+      "score": 0.8679,
+      "importance": 0.53,
+      "importance_score": 0.8679,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6582,
+        "recency": 0.6498,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -532,6 +473,84 @@
         "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
+      }
+    },
+    {
+      "story_id": "story_ca4fc0af45b4",
+      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8625,
+      "importance": 0.625,
+      "importance_score": 0.8625,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T09:43:51.945298Z",
+      "latest_at": "2026-12-18T09:43:51.945298Z",
+      "primary_item": {
+        "id": "hotelitem_cff731c4d16e",
+        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
@@ -569,14 +588,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8631,
-      "importance": 0.598,
-      "importance_score": 0.8631,
+      "score": 0.8615,
+      "importance": 0.5964,
+      "importance_score": 0.8615,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9902,
+        "recency": 0.9818,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -594,84 +613,6 @@
       }
     },
     {
-      "story_id": "story_ca4fc0af45b4",
-      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_cff731c4d16e",
-          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-18T00:40:46.654912Z"
-        },
-        {
-          "id": "hotelitem_ca4fc0af45b4",
-          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-18T00:40:46.654912Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_cff731c4d16e",
-          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-18T00:40:46.654912Z"
-        },
-        {
-          "id": "hotelitem_ca4fc0af45b4",
-          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-18T00:40:46.654912Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8625,
-      "importance": 0.625,
-      "importance_score": 0.8625,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T00:40:46.654912Z",
-      "latest_at": "2026-12-18T00:40:46.654912Z",
-      "primary_item": {
-        "id": "hotelitem_cff731c4d16e",
-        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
       "story_id": "story_c7c15b7680c9",
       "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
       "url": "https://www.chinahotel.org.cn/articles/17408",
@@ -686,7 +627,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-18T00:40:46.654912Z"
+          "published_at": "2026-12-18T09:43:51.945298Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -695,7 +636,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-18T00:40:46.654912Z"
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "source_count": 2,
@@ -710,7 +651,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-18T00:40:46.654912Z"
+          "published_at": "2026-12-18T09:43:51.945298Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -719,7 +660,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-18T00:40:46.654912Z"
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "item_count": 2,
@@ -739,14 +680,73 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-18T00:40:46.654912Z",
-      "latest_at": "2026-12-18T00:40:46.654912Z",
+      "earliest_at": "2026-12-18T09:43:51.945298Z",
+      "latest_at": "2026-12-18T09:43:51.945298Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
         "url": "https://www.chinahotel.org.cn/articles/17408",
         "source": "中国饭店协会",
         "source_name": "中国饭店协会"
+      }
+    },
+    {
+      "story_id": "story_c2467326b400",
+      "title": "万豪任命两名执行副总裁",
+      "url": "https://www.meadin.com/jd/305755.html",
+      "primary_url": "https://www.meadin.com/jd/305755.html",
+      "source": "迈点研究院",
+      "source_name": "迈点研究院",
+      "sources": [
+        {
+          "id": "hotelitem_c2467326b400",
+          "title": "万豪任命两名执行副总裁",
+          "url": "https://www.meadin.com/jd/305755.html",
+          "source": "迈点研究院",
+          "source_name": "迈点研究院",
+          "site_id": "meadin",
+          "published_at": "2026-12-18T09:43:51.945298Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "迈点研究院"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_c2467326b400",
+          "title": "万豪任命两名执行副总裁",
+          "url": "https://www.meadin.com/jd/305755.html",
+          "source": "迈点研究院",
+          "source_name": "迈点研究院",
+          "site_id": "meadin",
+          "published_at": "2026-12-18T09:43:51.945298Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.86,
+      "importance": 0.6,
+      "importance_score": 0.86,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T09:43:51.945298Z",
+      "latest_at": "2026-12-18T09:43:51.945298Z",
+      "primary_item": {
+        "id": "hotelitem_c2467326b400",
+        "title": "万豪任命两名执行副总裁",
+        "url": "https://www.meadin.com/jd/305755.html",
+        "source": "迈点研究院",
+        "source_name": "迈点研究院"
       }
     },
     {
@@ -784,14 +784,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8589,
-      "importance": 0.5936,
-      "importance_score": 0.8589,
+      "score": 0.8572,
+      "importance": 0.592,
+      "importance_score": 0.8572,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9681,
+        "recency": 0.9598,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -843,14 +843,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8588,
-      "importance": 0.5238,
-      "importance_score": 0.8588,
+      "score": 0.8563,
+      "importance": 0.5221,
+      "importance_score": 0.8563,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6188,
+        "recency": 0.6104,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -902,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.856,
-      "importance": 0.5906,
-      "importance_score": 0.856,
+      "score": 0.8543,
+      "importance": 0.5889,
+      "importance_score": 0.8543,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9531,
+        "recency": 0.9447,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -961,14 +961,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8546,
-      "importance": 0.5892,
-      "importance_score": 0.8546,
+      "score": 0.853,
+      "importance": 0.5875,
+      "importance_score": 0.853,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9459,
+        "recency": 0.9375,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1020,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8503,
-      "importance": 0.5847,
-      "importance_score": 0.8503,
+      "score": 0.8486,
+      "importance": 0.583,
+      "importance_score": 0.8486,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9236,
+        "recency": 0.9152,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1079,14 +1079,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8388,
-      "importance": 0.5884,
-      "importance_score": 0.8388,
+      "score": 0.8372,
+      "importance": 0.5867,
+      "importance_score": 0.8372,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9419,
+        "recency": 0.9336,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1138,14 +1138,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8385,
-      "importance": 0.5725,
-      "importance_score": 0.8385,
+      "score": 0.8369,
+      "importance": 0.5708,
+      "importance_score": 0.8369,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8626,
+        "recency": 0.8542,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1197,14 +1197,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8347,
-      "importance": 0.5841,
-      "importance_score": 0.8347,
+      "score": 0.8331,
+      "importance": 0.5825,
+      "importance_score": 0.8331,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9207,
+        "recency": 0.9123,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1256,14 +1256,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8342,
-      "importance": 0.5836,
-      "importance_score": 0.8342,
+      "score": 0.8326,
+      "importance": 0.5819,
+      "importance_score": 0.8326,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.918,
+        "recency": 0.9097,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1278,65 +1278,6 @@
         "url": "https://boutiquehotelnews.com/features/bhn-wrapped-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bhn-wrapped-2026",
         "source": "Boutique Hotel News",
         "source_name": "Boutique Hotel News"
-      }
-    },
-    {
-      "story_id": "story_565572e02064",
-      "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-      "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-      "primary_url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_565572e02064",
-          "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-          "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-11T15:33:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_565572e02064",
-          "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-          "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-11T15:33:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8227,
-      "importance": 0.5716,
-      "importance_score": 0.8227,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8582,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T15:33:47Z",
-      "latest_at": "2026-12-11T15:33:47Z",
-      "primary_item": {
-        "id": "hotelitem_565572e02064",
-        "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-        "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
       }
     },
     {
@@ -1374,14 +1315,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8227,
-      "importance": 0.5717,
-      "importance_score": 0.8227,
+      "score": 0.8211,
+      "importance": 0.57,
+      "importance_score": 0.8211,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8586,
+        "recency": 0.8502,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1394,6 +1335,65 @@
         "id": "hotelitem_b4bd9a5273f7",
         "title": "Charlestowne Hotels Assumes Management of Jackson Hole’s Wyoming Inn",
         "url": "https://lodgingmagazine.com/charlestowne-hotels-assumes-management-of-jackson-holes-wyoming-inn/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
+      }
+    },
+    {
+      "story_id": "story_565572e02064",
+      "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
+      "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
+      "primary_url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
+      "sources": [
+        {
+          "id": "hotelitem_565572e02064",
+          "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
+          "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-11T15:33:47Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Lodging Magazine"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_565572e02064",
+          "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
+          "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-11T15:33:47Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.821,
+      "importance": 0.57,
+      "importance_score": 0.821,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.8498,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-11T15:33:47Z",
+      "latest_at": "2026-12-11T15:33:47Z",
+      "primary_item": {
+        "id": "hotelitem_565572e02064",
+        "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
+        "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
         "source": "Lodging Magazine",
         "source_name": "Lodging Magazine"
       }
@@ -1433,14 +1433,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8176,
-      "importance": 0.5672,
-      "importance_score": 0.8176,
+      "score": 0.8151,
+      "importance": 0.5656,
+      "importance_score": 0.8151,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8362,
+        "recency": 0.8278,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1453,6 +1453,65 @@
         "id": "hotelitem_3b75b96b64f2",
         "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
         "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
+        "source": "Lodging Magazine",
+        "source_name": "Lodging Magazine"
+      }
+    },
+    {
+      "story_id": "story_92eea4f0055b",
+      "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+      "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+      "primary_url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+      "source": "Lodging Magazine",
+      "source_name": "Lodging Magazine",
+      "sources": [
+        {
+          "id": "hotelitem_92eea4f0055b",
+          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:32:41Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Lodging Magazine"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_92eea4f0055b",
+          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
+          "source": "Lodging Magazine",
+          "source_name": "Lodging Magazine",
+          "site_id": "lodgingmag",
+          "published_at": "2026-12-10T14:32:41Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8148,
+      "importance": 0.5653,
+      "importance_score": 0.8148,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.8267,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-10T14:32:41Z",
+      "latest_at": "2026-12-10T14:32:41Z",
+      "primary_item": {
+        "id": "hotelitem_92eea4f0055b",
+        "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
+        "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
         "source": "Lodging Magazine",
         "source_name": "Lodging Magazine"
       }
@@ -1492,14 +1551,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8173,
-      "importance": 0.567,
-      "importance_score": 0.8173,
+      "score": 0.8148,
+      "importance": 0.5654,
+      "importance_score": 0.8148,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8352,
+        "recency": 0.8269,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1551,14 +1610,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8172,
-      "importance": 0.567,
-      "importance_score": 0.8172,
+      "score": 0.8147,
+      "importance": 0.5653,
+      "importance_score": 0.8147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8349,
+        "recency": 0.8265,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1576,239 +1635,180 @@
       }
     },
     {
-      "story_id": "story_92eea4f0055b",
-      "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-      "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-      "primary_url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
+      "story_id": "story_74b14c5525a2",
+      "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+      "primary_url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+      "source": "Agoda",
+      "source_name": "Agoda",
       "sources": [
         {
-          "id": "hotelitem_92eea4f0055b",
-          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:32:41Z"
+          "id": "hotelitem_74b14c5525a2",
+          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Lodging Magazine"
+        "Agoda"
       ],
       "items": [
         {
-          "id": "hotelitem_92eea4f0055b",
-          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:32:41Z"
+          "id": "hotelitem_74b14c5525a2",
+          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8172,
-      "importance": 0.567,
-      "importance_score": 0.8172,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8351,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T14:32:41Z",
-      "latest_at": "2026-12-10T14:32:41Z",
+      "earliest_at": "2026-12-18T09:43:51.945298Z",
+      "latest_at": "2026-12-18T09:43:51.945298Z",
       "primary_item": {
-        "id": "hotelitem_92eea4f0055b",
-        "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-        "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
+        "id": "hotelitem_74b14c5525a2",
+        "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
-      "story_id": "story_cdbbc9227665",
-      "title": "美团发布2027年元旦出游趋势:“转场式跨年”成流行",
-      "url": "https://www.pinchain.com/article/354213",
-      "primary_url": "https://www.pinchain.com/article/354213",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
+      "story_id": "story_bab64c1bf2d8",
+      "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
+      "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
+      "primary_url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
+      "source": "Agoda",
+      "source_name": "Agoda",
       "sources": [
         {
-          "id": "hotelitem_cdbbc9227665",
-          "title": "美团发布2027年元旦出游趋势:“转场式跨年”成流行",
-          "url": "https://www.pinchain.com/article/354213",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T13:31:59Z"
+          "id": "hotelitem_bab64c1bf2d8",
+          "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "品橙旅游"
+        "Agoda"
       ],
       "items": [
         {
-          "id": "hotelitem_cdbbc9227665",
-          "title": "美团发布2027年元旦出游趋势:“转场式跨年”成流行",
-          "url": "https://www.pinchain.com/article/354213",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T13:31:59Z"
+          "id": "hotelitem_bab64c1bf2d8",
+          "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8155,
-      "importance": 0.5979,
-      "importance_score": 0.8155,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9897,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-17T13:31:59Z",
-      "latest_at": "2026-12-17T13:31:59Z",
+      "earliest_at": "2026-12-18T09:43:51.945298Z",
+      "latest_at": "2026-12-18T09:43:51.945298Z",
       "primary_item": {
-        "id": "hotelitem_cdbbc9227665",
-        "title": "美团发布2027年元旦出游趋势:“转场式跨年”成流行",
-        "url": "https://www.pinchain.com/article/354213",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
+        "id": "hotelitem_bab64c1bf2d8",
+        "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
+        "url": "https://www.agoda.com/press/agoda-reveals-top-5-winter-onsen-destinations-in-japan-among-international-travelers/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
-      "story_id": "story_0624fd648d2d",
-      "title": "同程旅行:跨年夜当天机票 酒店预订热度快速上涨",
-      "url": "https://www.pinchain.com/article/354214",
-      "primary_url": "https://www.pinchain.com/article/354214",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
+      "story_id": "story_70ff67fbd50a",
+      "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+      "primary_url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+      "source": "Agoda",
+      "source_name": "Agoda",
       "sources": [
         {
-          "id": "hotelitem_0624fd648d2d",
-          "title": "同程旅行:跨年夜当天机票 酒店预订热度快速上涨",
-          "url": "https://www.pinchain.com/article/354214",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T13:35:07Z"
+          "id": "hotelitem_70ff67fbd50a",
+          "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "品橙旅游"
+        "Agoda"
       ],
       "items": [
         {
-          "id": "hotelitem_0624fd648d2d",
-          "title": "同程旅行:跨年夜当天机票 酒店预订热度快速上涨",
-          "url": "https://www.pinchain.com/article/354214",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T13:35:07Z"
+          "id": "hotelitem_70ff67fbd50a",
+          "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-18T09:43:51.945298Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8155,
-      "importance": 0.5979,
-      "importance_score": 0.8155,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9897,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-17T13:35:07Z",
-      "latest_at": "2026-12-17T13:35:07Z",
+      "earliest_at": "2026-12-18T09:43:51.945298Z",
+      "latest_at": "2026-12-18T09:43:51.945298Z",
       "primary_item": {
-        "id": "hotelitem_0624fd648d2d",
-        "title": "同程旅行:跨年夜当天机票 酒店预订热度快速上涨",
-        "url": "https://www.pinchain.com/article/354214",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
-      }
-    },
-    {
-      "story_id": "story_9325a2b99695",
-      "title": "途家：元旦民宿预订“00后”占六成",
-      "url": "https://www.pinchain.com/article/354189",
-      "primary_url": "https://www.pinchain.com/article/354189",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
-      "sources": [
-        {
-          "id": "hotelitem_9325a2b99695",
-          "title": "途家：元旦民宿预订“00后”占六成",
-          "url": "https://www.pinchain.com/article/354189",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T06:03:17Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "品橙旅游"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_9325a2b99695",
-          "title": "途家：元旦民宿预订“00后”占六成",
-          "url": "https://www.pinchain.com/article/354189",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-17T06:03:17Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8142,
-      "importance": 0.5966,
-      "importance_score": 0.8142,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9828,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T06:03:17Z",
-      "latest_at": "2026-12-17T06:03:17Z",
-      "primary_item": {
-        "id": "hotelitem_9325a2b99695",
-        "title": "途家：元旦民宿预订“00后”占六成",
-        "url": "https://www.pinchain.com/article/354189",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
+        "id": "hotelitem_70ff67fbd50a",
+        "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     }
   ]
