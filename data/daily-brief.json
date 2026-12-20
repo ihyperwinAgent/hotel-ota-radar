@@ -1,67 +1,8 @@
 {
-  "generated_at": "2026-12-19T23:54:17.887830Z",
+  "generated_at": "2026-12-20T05:10:54.461383Z",
   "window_hours": 1080,
   "total_items": 30,
   "items": [
-    {
-      "story_id": "story_c44ba71d0ac9",
-      "title": "Kaplan Fox Encourages Trip Com Group Limited Nasdaq Tcom Investors With Losses To Contact The Firm Before January 25 2027",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423036/1020/en/kaplan-fox-encourages-trip-com-group-limited-nasdaq-tcom-investors-with-losses-to-contact-the-firm-before-january-25-2027.html",
-      "primary_url": "https://www.globenewswire.com/news-release/2026/12/16/3423036/1020/en/kaplan-fox-encourages-trip-com-group-limited-nasdaq-tcom-investors-with-losses-to-contact-the-firm-before-january-25-2027.html",
-      "source": "携程 Trip.com IR",
-      "source_name": "携程 Trip.com IR",
-      "sources": [
-        {
-          "id": "hotelitem_c44ba71d0ac9",
-          "title": "Kaplan Fox Encourages Trip Com Group Limited Nasdaq Tcom Investors With Losses To Contact The Firm Before January 25 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423036/1020/en/kaplan-fox-encourages-trip-com-group-limited-nasdaq-tcom-investors-with-losses-to-contact-the-firm-before-january-25-2027.html",
-          "source": "携程 Trip.com IR",
-          "source_name": "携程 Trip.com IR",
-          "site_id": "trip_ir",
-          "published_at": "2026-12-16T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "携程 Trip.com IR"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_c44ba71d0ac9",
-          "title": "Kaplan Fox Encourages Trip Com Group Limited Nasdaq Tcom Investors With Losses To Contact The Firm Before January 25 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423036/1020/en/kaplan-fox-encourages-trip-com-group-limited-nasdaq-tcom-investors-with-losses-to-contact-the-firm-before-january-25-2027.html",
-          "source": "携程 Trip.com IR",
-          "source_name": "携程 Trip.com IR",
-          "site_id": "trip_ir",
-          "published_at": "2026-12-16T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9954,
-      "importance": 0.5822,
-      "importance_score": 0.9954,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9112,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-16T00:00:00Z",
-      "latest_at": "2026-12-16T00:00:00Z",
-      "primary_item": {
-        "id": "hotelitem_c44ba71d0ac9",
-        "title": "Kaplan Fox Encourages Trip Com Group Limited Nasdaq Tcom Investors With Losses To Contact The Firm Before January 25 2027",
-        "url": "https://www.globenewswire.com/news-release/2026/12/16/3423036/1020/en/kaplan-fox-encourages-trip-com-group-limited-nasdaq-tcom-investors-with-losses-to-contact-the-firm-before-january-25-2027.html",
-        "source": "携程 Trip.com IR",
-        "source_name": "携程 Trip.com IR"
-      }
-    },
     {
       "story_id": "story_4c69ddb482c0",
       "title": "Marriott taps execs to lead restructured tech, commercial operations",
@@ -97,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9413,
-      "importance": 0.5858,
-      "importance_score": 0.9413,
+      "score": 0.9404,
+      "importance": 0.5848,
+      "importance_score": 0.9404,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9291,
+        "recency": 0.9242,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -119,6 +60,124 @@
         "url": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/",
         "source": "Hotel Dive",
         "source_name": "Hotel Dive"
+      }
+    },
+    {
+      "story_id": "story_97b685b67842",
+      "title": "Accor unveils key luxury and lifestyle openings for 2027",
+      "url": "https://boutiquehotelnews.com/news/industry/accor-luxury-hotel-openings/?utm_source=rss&utm_medium=rss&utm_campaign=accor-luxury-hotel-openings",
+      "primary_url": "https://boutiquehotelnews.com/news/industry/accor-luxury-hotel-openings/?utm_source=rss&utm_medium=rss&utm_campaign=accor-luxury-hotel-openings",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_97b685b67842",
+          "title": "Accor unveils key luxury and lifestyle openings for 2027",
+          "url": "https://boutiquehotelnews.com/news/industry/accor-luxury-hotel-openings/?utm_source=rss&utm_medium=rss&utm_campaign=accor-luxury-hotel-openings",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-18T13:00:17Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_97b685b67842",
+          "title": "Accor unveils key luxury and lifestyle openings for 2027",
+          "url": "https://boutiquehotelnews.com/news/industry/accor-luxury-hotel-openings/?utm_source=rss&utm_medium=rss&utm_campaign=accor-luxury-hotel-openings",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-18T13:00:17Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9328,
+      "importance": 0.5926,
+      "importance_score": 0.9328,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9628,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T13:00:17Z",
+      "latest_at": "2026-12-18T13:00:17Z",
+      "primary_item": {
+        "id": "hotelitem_97b685b67842",
+        "title": "Accor unveils key luxury and lifestyle openings for 2027",
+        "url": "https://boutiquehotelnews.com/news/industry/accor-luxury-hotel-openings/?utm_source=rss&utm_medium=rss&utm_campaign=accor-luxury-hotel-openings",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
+      }
+    },
+    {
+      "story_id": "story_f3834f815d1e",
+      "title": "Why independent hotels can’t afford to keep putting off investment",
+      "url": "https://boutiquehotelnews.com/features/independent-hotels-investment/?utm_source=rss&utm_medium=rss&utm_campaign=independent-hotels-investment",
+      "primary_url": "https://boutiquehotelnews.com/features/independent-hotels-investment/?utm_source=rss&utm_medium=rss&utm_campaign=independent-hotels-investment",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_f3834f815d1e",
+          "title": "Why independent hotels can’t afford to keep putting off investment",
+          "url": "https://boutiquehotelnews.com/features/independent-hotels-investment/?utm_source=rss&utm_medium=rss&utm_campaign=independent-hotels-investment",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-16T11:25:32Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_f3834f815d1e",
+          "title": "Why independent hotels can’t afford to keep putting off investment",
+          "url": "https://boutiquehotelnews.com/features/independent-hotels-investment/?utm_source=rss&utm_medium=rss&utm_campaign=independent-hotels-investment",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-16T11:25:32Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.924,
+      "importance": 0.5834,
+      "importance_score": 0.924,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9169,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-16T11:25:32Z",
+      "latest_at": "2026-12-16T11:25:32Z",
+      "primary_item": {
+        "id": "hotelitem_f3834f815d1e",
+        "title": "Why independent hotels can’t afford to keep putting off investment",
+        "url": "https://boutiquehotelnews.com/features/independent-hotels-investment/?utm_source=rss&utm_medium=rss&utm_campaign=independent-hotels-investment",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
       }
     },
     {
@@ -156,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9133,
-      "importance": 0.5218,
-      "importance_score": 0.9133,
+      "score": 0.9119,
+      "importance": 0.5208,
+      "importance_score": 0.9119,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6088,
+        "recency": 0.6039,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9024,
-      "importance": 0.5637,
-      "importance_score": 0.9024,
+      "score": 0.9009,
+      "importance": 0.5627,
+      "importance_score": 0.9009,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8185,
+        "recency": 0.8136,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9011,
-      "importance": 0.5628,
-      "importance_score": 0.9011,
+      "score": 0.8996,
+      "importance": 0.5618,
+      "importance_score": 0.8996,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.814,
+        "recency": 0.8092,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -333,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8865,
-      "importance": 0.5427,
-      "importance_score": 0.8865,
+      "score": 0.8851,
+      "importance": 0.5417,
+      "importance_score": 0.8851,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7133,
+        "recency": 0.7084,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -392,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8864,
-      "importance": 0.5426,
-      "importance_score": 0.8864,
+      "score": 0.885,
+      "importance": 0.5416,
+      "importance_score": 0.885,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.713,
+        "recency": 0.7081,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -431,7 +490,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -440,7 +499,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 2,
@@ -455,7 +514,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -464,7 +523,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 2,
@@ -484,8 +543,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_cff731c4d16e",
         "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
@@ -509,7 +568,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -518,7 +577,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 2,
@@ -533,7 +592,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -542,7 +601,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 2,
@@ -562,8 +621,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -587,7 +646,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -602,7 +661,7 @@
           "source": "迈点研究院",
           "source_name": "迈点研究院",
           "site_id": "meadin",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -621,14 +680,73 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_7c490b65e7e1",
         "title": "君亭酒店停牌筹划二度易主",
         "url": "https://www.meadin.com/jd/305790.html",
         "source": "迈点研究院",
         "source_name": "迈点研究院"
+      }
+    },
+    {
+      "story_id": "story_375267a7af9d",
+      "title": "Discover the ultimate guest entertainment experience",
+      "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+      "primary_url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
+      "sources": [
+        {
+          "id": "hotelitem_375267a7af9d",
+          "title": "Discover the ultimate guest entertainment experience",
+          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-02T15:30:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Management"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_375267a7af9d",
+          "title": "Discover the ultimate guest entertainment experience",
+          "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-02T15:30:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8561,
+      "importance": 0.5219,
+      "importance_score": 0.8561,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.6096,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-02T15:30:38Z",
+      "latest_at": "2026-12-02T15:30:38Z",
+      "primary_item": {
+        "id": "hotelitem_375267a7af9d",
+        "title": "Discover the ultimate guest entertainment experience",
+        "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
       }
     },
     {
@@ -666,14 +784,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8547,
-      "importance": 0.5893,
-      "importance_score": 0.8547,
+      "score": 0.8537,
+      "importance": 0.5883,
+      "importance_score": 0.8537,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9465,
+        "recency": 0.9416,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -725,14 +843,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8504,
-      "importance": 0.5849,
-      "importance_score": 0.8504,
+      "score": 0.8495,
+      "importance": 0.5839,
+      "importance_score": 0.8495,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9244,
+        "recency": 0.9195,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -784,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8475,
-      "importance": 0.5819,
-      "importance_score": 0.8475,
+      "score": 0.8466,
+      "importance": 0.5809,
+      "importance_score": 0.8466,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9094,
+        "recency": 0.9045,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -843,14 +961,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8461,
-      "importance": 0.5804,
-      "importance_score": 0.8461,
+      "score": 0.8452,
+      "importance": 0.5795,
+      "importance_score": 0.8452,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9022,
+        "recency": 0.8973,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -868,6 +986,183 @@
       }
     },
     {
+      "story_id": "story_7bcb209b89d0",
+      "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
+      "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
+      "primary_url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
+      "sources": [
+        {
+          "id": "hotelitem_7bcb209b89d0",
+          "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
+          "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-11-30T20:56:36Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Management"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_7bcb209b89d0",
+          "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
+          "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-11-30T20:56:36Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8445,
+      "importance": 0.514,
+      "importance_score": 0.8445,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.5701,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-11-30T20:56:36Z",
+      "latest_at": "2026-11-30T20:56:36Z",
+      "primary_item": {
+        "id": "hotelitem_7bcb209b89d0",
+        "title": "Beyond Room Rate: Why Revenue Management Needs A Broader Role",
+        "url": "https://www.hotelmanagement.net/resource/beyond-room-rate-why-revenue-management-needs-broader-role",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
+      }
+    },
+    {
+      "story_id": "story_b205af5b3988",
+      "title": "MAYA Private Capital Investments acquires Hotel Bristol in Verbier",
+      "url": "https://boutiquehotelnews.com/news/finance-and-investment/maya-hotel-bristol-verbier/?utm_source=rss&utm_medium=rss&utm_campaign=maya-hotel-bristol-verbier",
+      "primary_url": "https://boutiquehotelnews.com/news/finance-and-investment/maya-hotel-bristol-verbier/?utm_source=rss&utm_medium=rss&utm_campaign=maya-hotel-bristol-verbier",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_b205af5b3988",
+          "title": "MAYA Private Capital Investments acquires Hotel Bristol in Verbier",
+          "url": "https://boutiquehotelnews.com/news/finance-and-investment/maya-hotel-bristol-verbier/?utm_source=rss&utm_medium=rss&utm_campaign=maya-hotel-bristol-verbier",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-15T09:59:03Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_b205af5b3988",
+          "title": "MAYA Private Capital Investments acquires Hotel Bristol in Verbier",
+          "url": "https://boutiquehotelnews.com/news/finance-and-investment/maya-hotel-bristol-verbier/?utm_source=rss&utm_medium=rss&utm_campaign=maya-hotel-bristol-verbier",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-15T09:59:03Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8294,
+      "importance": 0.5787,
+      "importance_score": 0.8294,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.8933,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-15T09:59:03Z",
+      "latest_at": "2026-12-15T09:59:03Z",
+      "primary_item": {
+        "id": "hotelitem_b205af5b3988",
+        "title": "MAYA Private Capital Investments acquires Hotel Bristol in Verbier",
+        "url": "https://boutiquehotelnews.com/news/finance-and-investment/maya-hotel-bristol-verbier/?utm_source=rss&utm_medium=rss&utm_campaign=maya-hotel-bristol-verbier",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
+      }
+    },
+    {
+      "story_id": "story_753e7ad13ba4",
+      "title": "The Modern Hotel Stay: High-Tech Convenience, Human Connection",
+      "url": "https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection",
+      "primary_url": "https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
+      "sources": [
+        {
+          "id": "hotelitem_753e7ad13ba4",
+          "title": "The Modern Hotel Stay: High-Tech Convenience, Human Connection",
+          "url": "https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-11T20:15:28Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Management"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_753e7ad13ba4",
+          "title": "The Modern Hotel Stay: High-Tech Convenience, Human Connection",
+          "url": "https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-11T20:15:28Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8261,
+      "importance": 0.5628,
+      "importance_score": 0.8261,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.814,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-11T20:15:28Z",
+      "latest_at": "2026-12-11T20:15:28Z",
+      "primary_item": {
+        "id": "hotelitem_753e7ad13ba4",
+        "title": "The Modern Hotel Stay: High-Tech Convenience, Human Connection",
+        "url": "https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
+      }
+    },
+    {
       "story_id": "story_74b14c5525a2",
       "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
       "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
@@ -882,7 +1177,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -897,7 +1192,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -916,8 +1211,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -941,7 +1236,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -956,7 +1251,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -975,8 +1270,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_bab64c1bf2d8",
         "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
@@ -1000,7 +1295,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1015,7 +1310,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1034,8 +1329,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1059,7 +1354,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1074,7 +1369,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1093,8 +1388,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_c49651e33f20",
         "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
@@ -1118,7 +1413,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1133,7 +1428,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1152,8 +1447,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_5d77eb803d03",
         "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
@@ -1177,7 +1472,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1192,7 +1487,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1211,8 +1506,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_2732796fe008",
         "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
@@ -1236,7 +1531,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1251,7 +1546,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1270,8 +1565,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_e08f8ec4eadf",
         "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
@@ -1295,7 +1590,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1310,7 +1605,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1329,8 +1624,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_bedbb8aa5914",
         "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
@@ -1354,7 +1649,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "source_count": 1,
@@ -1369,7 +1664,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-19T23:54:17.887830Z"
+          "published_at": "2026-12-20T05:10:54.461383Z"
         }
       ],
       "item_count": 1,
@@ -1388,14 +1683,73 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
       "primary_item": {
         "id": "hotelitem_950f979327ad",
         "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
         "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
         "source": "Agoda",
         "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_219ee43f63d5",
+      "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
+      "url": "https://www.chinahotel.org.cn/articles/18104",
+      "primary_url": "https://www.chinahotel.org.cn/articles/18104",
+      "source": "中国饭店协会",
+      "source_name": "中国饭店协会",
+      "sources": [
+        {
+          "id": "hotelitem_219ee43f63d5",
+          "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
+          "url": "https://www.chinahotel.org.cn/articles/18104",
+          "source": "中国饭店协会",
+          "source_name": "中国饭店协会",
+          "site_id": "chinahotel",
+          "published_at": "2026-12-20T05:10:54.461383Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "中国饭店协会"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_219ee43f63d5",
+          "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
+          "url": "https://www.chinahotel.org.cn/articles/18104",
+          "source": "中国饭店协会",
+          "source_name": "中国饭店协会",
+          "site_id": "chinahotel",
+          "published_at": "2026-12-20T05:10:54.461383Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.81,
+      "importance": 0.6,
+      "importance_score": 0.81,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-20T05:10:54.461383Z",
+      "latest_at": "2026-12-20T05:10:54.461383Z",
+      "primary_item": {
+        "id": "hotelitem_219ee43f63d5",
+        "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
+        "url": "https://www.chinahotel.org.cn/articles/18104",
+        "source": "中国饭店协会",
+        "source_name": "中国饭店协会"
       }
     },
     {
@@ -1433,14 +1787,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8113,
-      "importance": 0.563,
-      "importance_score": 0.8113,
+      "score": 0.8099,
+      "importance": 0.562,
+      "importance_score": 0.8099,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8149,
+        "recency": 0.81,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1453,360 +1807,6 @@
         "id": "hotelitem_b4bd9a5273f7",
         "title": "Charlestowne Hotels Assumes Management of Jackson Hole’s Wyoming Inn",
         "url": "https://lodgingmagazine.com/charlestowne-hotels-assumes-management-of-jackson-holes-wyoming-inn/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_565572e02064",
-      "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-      "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-      "primary_url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_565572e02064",
-          "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-          "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-11T15:33:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_565572e02064",
-          "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-          "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-11T15:33:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8112,
-      "importance": 0.5629,
-      "importance_score": 0.8112,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8145,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T15:33:47Z",
-      "latest_at": "2026-12-11T15:33:47Z",
-      "primary_item": {
-        "id": "hotelitem_565572e02064",
-        "title": "Genuine Hospitality, LLC Selected to Operate Staybridge Suites Columbia, MO",
-        "url": "https://lodgingmagazine.com/genuine-hospitality-llc-selected-to-operate-staybridge-suites-columbia-mo/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_219ee43f63d5",
-      "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
-      "url": "https://www.chinahotel.org.cn/articles/18104",
-      "primary_url": "https://www.chinahotel.org.cn/articles/18104",
-      "source": "中国饭店协会",
-      "source_name": "中国饭店协会",
-      "sources": [
-        {
-          "id": "hotelitem_219ee43f63d5",
-          "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
-          "url": "https://www.chinahotel.org.cn/articles/18104",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-19T23:54:17.887830Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "中国饭店协会"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_219ee43f63d5",
-          "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
-          "url": "https://www.chinahotel.org.cn/articles/18104",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-19T23:54:17.887830Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.81,
-      "importance": 0.6,
-      "importance_score": 0.81,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-19T23:54:17.887830Z",
-      "latest_at": "2026-12-19T23:54:17.887830Z",
-      "primary_item": {
-        "id": "hotelitem_219ee43f63d5",
-        "title": "陈新华会长出席市场监管总局“优化消费环境 共享放心消费”专题新闻发布会 12月4日上午，市场监管总局召开“优化消费环境 共享放心消费”专题新闻发布会，通报全国“优化消费环境月”活动情况。发布会由市场监管总局新闻宣传司副司长孙延峰主持。市场监管总局执法稽查局副局长彭增田，工业和信息化部消费品工业司一级巡视员冯海沧，江苏省市场监管局党组成员、副局长姜伟，中国饭店协会会长陈新华出席。",
-        "url": "https://www.chinahotel.org.cn/articles/18104",
-        "source": "中国饭店协会",
-        "source_name": "中国饭店协会"
-      }
-    },
-    {
-      "story_id": "story_3b75b96b64f2",
-      "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
-      "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
-      "primary_url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_3b75b96b64f2",
-          "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
-          "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T15:48:11Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_3b75b96b64f2",
-          "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
-          "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T15:48:11Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.5585,
-      "importance_score": 0.8048,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.7925,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T15:48:11Z",
-      "latest_at": "2026-12-10T15:48:11Z",
-      "primary_item": {
-        "id": "hotelitem_3b75b96b64f2",
-        "title": "CoStar: U.S. Hotel Results for Week Ending Dec. 5",
-        "url": "https://lodgingmagazine.com/costar-u-s-hotel-results-for-week-ending-dec-5/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_423860f4a6f4",
-      "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
-      "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
-      "primary_url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_423860f4a6f4",
-          "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
-          "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:43:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_423860f4a6f4",
-          "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
-          "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:43:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8045,
-      "importance": 0.5583,
-      "importance_score": 0.8045,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.7915,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T14:43:47Z",
-      "latest_at": "2026-12-10T14:43:47Z",
-      "primary_item": {
-        "id": "hotelitem_423860f4a6f4",
-        "title": "Reflecting on the Modern History of Hotel HR and Team Member Development",
-        "url": "https://lodgingmagazine.com/reflecting-on-the-modern-history-of-hotel-hr-and-team-member-development/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_b0a591a59cfe",
-      "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
-      "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
-      "primary_url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_b0a591a59cfe",
-          "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
-          "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:19:38Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_b0a591a59cfe",
-          "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
-          "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:19:38Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8044,
-      "importance": 0.5582,
-      "importance_score": 0.8044,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.7911,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T14:19:38Z",
-      "latest_at": "2026-12-10T14:19:38Z",
-      "primary_item": {
-        "id": "hotelitem_b0a591a59cfe",
-        "title": "Extended Stay America Premier Suites Roanoke – Vinton Opens in Virginia",
-        "url": "https://lodgingmagazine.com/extended-stay-america-premier-suites-roanoke-vinton-opens-in-virginia/",
-        "source": "Lodging Magazine",
-        "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_92eea4f0055b",
-      "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-      "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-      "primary_url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-      "source": "Lodging Magazine",
-      "source_name": "Lodging Magazine",
-      "sources": [
-        {
-          "id": "hotelitem_92eea4f0055b",
-          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:32:41Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Lodging Magazine"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_92eea4f0055b",
-          "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-          "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
-          "source": "Lodging Magazine",
-          "source_name": "Lodging Magazine",
-          "site_id": "lodgingmag",
-          "published_at": "2026-12-10T14:32:41Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8044,
-      "importance": 0.5583,
-      "importance_score": 0.8044,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.7913,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-10T14:32:41Z",
-      "latest_at": "2026-12-10T14:32:41Z",
-      "primary_item": {
-        "id": "hotelitem_92eea4f0055b",
-        "title": "eviivo Integrates With Lightspeed Restaurant ePOS",
-        "url": "https://lodgingmagazine.com/eviivo-integrates-with-lightspeed-restaurant-epos/",
         "source": "Lodging Magazine",
         "source_name": "Lodging Magazine"
       }
