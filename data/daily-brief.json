@@ -1,8 +1,67 @@
 {
-  "generated_at": "2026-12-23T01:26:41.501100Z",
+  "generated_at": "2026-12-23T10:14:34.504715Z",
   "window_hours": 1080,
   "total_items": 30,
   "items": [
+    {
+      "story_id": "story_bc0b6593cc45",
+      "title": "IHG acquires UK luxury homestay platform Plum Guide",
+      "url": "https://boutiquehotelnews.com/news/finance-and-investment/ihg-acquires-plum-guide/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-acquires-plum-guide",
+      "primary_url": "https://boutiquehotelnews.com/news/finance-and-investment/ihg-acquires-plum-guide/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-acquires-plum-guide",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_bc0b6593cc45",
+          "title": "IHG acquires UK luxury homestay platform Plum Guide",
+          "url": "https://boutiquehotelnews.com/news/finance-and-investment/ihg-acquires-plum-guide/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-acquires-plum-guide",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-23T09:48:52Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_bc0b6593cc45",
+          "title": "IHG acquires UK luxury homestay platform Plum Guide",
+          "url": "https://boutiquehotelnews.com/news/finance-and-investment/ihg-acquires-plum-guide/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-acquires-plum-guide",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-23T09:48:52Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9399,
+      "importance": 0.5999,
+      "importance_score": 0.9399,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9996,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T09:48:52Z",
+      "latest_at": "2026-12-23T09:48:52Z",
+      "primary_item": {
+        "id": "hotelitem_bc0b6593cc45",
+        "title": "IHG acquires UK luxury homestay platform Plum Guide",
+        "url": "https://boutiquehotelnews.com/news/finance-and-investment/ihg-acquires-plum-guide/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-acquires-plum-guide",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
+      }
+    },
     {
       "story_id": "story_4c69ddb482c0",
       "title": "Marriott taps execs to lead restructured tech, commercial operations",
@@ -38,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9282,
-      "importance": 0.5722,
-      "importance_score": 0.9282,
+      "score": 0.9266,
+      "importance": 0.5706,
+      "importance_score": 0.9266,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.861,
+        "recency": 0.8528,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -60,65 +119,6 @@
         "url": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/",
         "source": "Hotel Dive",
         "source_name": "Hotel Dive"
-      }
-    },
-    {
-      "story_id": "story_b1b5ac2c05a7",
-      "title": "严查人车不符、拒载 上海出租车网约车新规发布",
-      "url": "https://www.pinchain.com/article/354381",
-      "primary_url": "https://www.pinchain.com/article/354381",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
-      "sources": [
-        {
-          "id": "hotelitem_b1b5ac2c05a7",
-          "title": "严查人车不符、拒载 上海出租车网约车新规发布",
-          "url": "https://www.pinchain.com/article/354381",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-22T09:00:14Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "品橙旅游"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_b1b5ac2c05a7",
-          "title": "严查人车不符、拒载 上海出租车网约车新规发布",
-          "url": "https://www.pinchain.com/article/354381",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-22T09:00:14Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.9271,
-      "importance": 0.597,
-      "importance_score": 0.9271,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9848,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T09:00:14Z",
-      "latest_at": "2026-12-22T09:00:14Z",
-      "primary_item": {
-        "id": "hotelitem_b1b5ac2c05a7",
-        "title": "严查人车不符、拒载 上海出租车网约车新规发布",
-        "url": "https://www.pinchain.com/article/354381",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
       }
     },
     {
@@ -156,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9206,
-      "importance": 0.5799,
-      "importance_score": 0.9206,
+      "score": 0.9191,
+      "importance": 0.5783,
+      "importance_score": 0.9191,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8996,
+        "recency": 0.8914,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8933,
-      "importance": 0.5081,
-      "importance_score": 0.8933,
+      "score": 0.891,
+      "importance": 0.5065,
+      "importance_score": 0.891,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5407,
+        "recency": 0.5325,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8824,
-      "importance": 0.5501,
-      "importance_score": 0.8824,
+      "score": 0.88,
+      "importance": 0.5484,
+      "importance_score": 0.88,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7504,
+        "recency": 0.7422,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -333,14 +333,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8811,
-      "importance": 0.5492,
-      "importance_score": 0.8811,
+      "score": 0.8787,
+      "importance": 0.5476,
+      "importance_score": 0.8787,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.746,
+        "recency": 0.7378,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -392,14 +392,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8665,
-      "importance": 0.529,
-      "importance_score": 0.8665,
+      "score": 0.8641,
+      "importance": 0.5274,
+      "importance_score": 0.8641,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6452,
+        "recency": 0.6371,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -451,14 +451,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8664,
-      "importance": 0.529,
-      "importance_score": 0.8664,
+      "score": 0.864,
+      "importance": 0.5273,
+      "importance_score": 0.864,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6449,
+        "recency": 0.6367,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -473,6 +473,84 @@
         "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
         "source": "eHotelier",
         "source_name": "eHotelier"
+      }
+    },
+    {
+      "story_id": "story_ca4fc0af45b4",
+      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-23T10:14:34.504715Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-23T10:14:34.504715Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_cff731c4d16e",
+          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-23T10:14:34.504715Z"
+        },
+        {
+          "id": "hotelitem_ca4fc0af45b4",
+          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
+          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-23T10:14:34.504715Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8625,
+      "importance": 0.625,
+      "importance_score": 0.8625,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
+      "primary_item": {
+        "id": "hotelitem_cff731c4d16e",
+        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
+        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
@@ -510,14 +588,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8638,
-      "importance": 0.5988,
-      "importance_score": 0.8638,
+      "score": 0.8623,
+      "importance": 0.5972,
+      "importance_score": 0.8623,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9939,
+        "recency": 0.9858,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -535,81 +613,62 @@
       }
     },
     {
-      "story_id": "story_ca4fc0af45b4",
-      "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-      "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-      "primary_url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-      "source": "Agoda",
-      "source_name": "Agoda",
+      "story_id": "story_d2323c24a7ed",
+      "title": "Hotel Management's 2026 top lists",
+      "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+      "primary_url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
       "sources": [
         {
-          "id": "hotelitem_cff731c4d16e",
-          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
-        },
-        {
-          "id": "hotelitem_ca4fc0af45b4",
-          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "id": "hotelitem_d2323c24a7ed",
+          "title": "Hotel Management's 2026 top lists",
+          "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-22T18:47:28Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Agoda"
+        "Hotel Management"
       ],
       "items": [
         {
-          "id": "hotelitem_cff731c4d16e",
-          "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
-        },
-        {
-          "id": "hotelitem_ca4fc0af45b4",
-          "title": "Agoda becomes first travel platform to seaml ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... December 10, 2026 / Product",
-          "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "id": "hotelitem_d2323c24a7ed",
+          "title": "Hotel Management's 2026 top lists",
+          "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-22T18:47:28Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8625,
-      "importance": 0.625,
-      "importance_score": 0.8625,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8622,
+      "importance": 0.5971,
+      "importance_score": 0.8622,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
+        "recency": 0.9857,
+        "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-22T18:47:28Z",
+      "latest_at": "2026-12-22T18:47:28Z",
       "primary_item": {
-        "id": "hotelitem_cff731c4d16e",
-        "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
-        "url": "https://www.agoda.com/press/agoda-becomes-first-travel-platform-regionally-to-seamlessly-connect-with-metas-muse/",
-        "source": "Agoda",
-        "source_name": "Agoda"
+        "id": "hotelitem_d2323c24a7ed",
+        "title": "Hotel Management's 2026 top lists",
+        "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
       }
     },
     {
@@ -627,7 +686,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -636,7 +695,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 2,
@@ -651,7 +710,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -660,7 +719,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 2,
@@ -680,73 +739,14 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
         "url": "https://www.chinahotel.org.cn/articles/17408",
         "source": "中国饭店协会",
         "source_name": "中国饭店协会"
-      }
-    },
-    {
-      "story_id": "story_125aad881d52",
-      "title": "烧钱百亿元折戟中国，OYO靠新故事上市了",
-      "url": "https://www.meadin.com/jd/305811.html",
-      "primary_url": "https://www.meadin.com/jd/305811.html",
-      "source": "迈点研究院",
-      "source_name": "迈点研究院",
-      "sources": [
-        {
-          "id": "hotelitem_125aad881d52",
-          "title": "烧钱百亿元折戟中国，OYO靠新故事上市了",
-          "url": "https://www.meadin.com/jd/305811.html",
-          "source": "迈点研究院",
-          "source_name": "迈点研究院",
-          "site_id": "meadin",
-          "published_at": "2026-12-23T01:26:41.501100Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "迈点研究院"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_125aad881d52",
-          "title": "烧钱百亿元折戟中国，OYO靠新故事上市了",
-          "url": "https://www.meadin.com/jd/305811.html",
-          "source": "迈点研究院",
-          "source_name": "迈点研究院",
-          "site_id": "meadin",
-          "published_at": "2026-12-23T01:26:41.501100Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.86,
-      "importance": 0.6,
-      "importance_score": 0.86,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
-      "primary_item": {
-        "id": "hotelitem_125aad881d52",
-        "title": "烧钱百亿元折戟中国，OYO靠新故事上市了",
-        "url": "https://www.meadin.com/jd/305811.html",
-        "source": "迈点研究院",
-        "source_name": "迈点研究院"
       }
     },
     {
@@ -784,14 +784,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8587,
-      "importance": 0.5935,
-      "importance_score": 0.8587,
+      "score": 0.8572,
+      "importance": 0.5919,
+      "importance_score": 0.8572,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9675,
+        "recency": 0.9594,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -843,14 +843,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8475,
-      "importance": 0.5974,
-      "importance_score": 0.8475,
+      "score": 0.8459,
+      "importance": 0.5958,
+      "importance_score": 0.8459,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9871,
+        "recency": 0.979,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -902,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8415,
-      "importance": 0.5757,
-      "importance_score": 0.8415,
+      "score": 0.84,
+      "importance": 0.574,
+      "importance_score": 0.84,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8784,
+        "recency": 0.8702,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -922,6 +922,65 @@
         "id": "hotelitem_21136e4b36d7",
         "title": "LivAway Suites appoints chief commercial officer",
         "url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
+        "source": "Hotel Dive",
+        "source_name": "Hotel Dive"
+      }
+    },
+    {
+      "story_id": "story_87ce835d55b3",
+      "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
+      "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
+      "primary_url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
+      "source": "Hotel Dive",
+      "source_name": "Hotel Dive",
+      "sources": [
+        {
+          "id": "hotelitem_87ce835d55b3",
+          "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
+          "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
+          "source": "Hotel Dive",
+          "source_name": "Hotel Dive",
+          "site_id": "hoteldive",
+          "published_at": "2026-12-16T14:15:41Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Dive"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_87ce835d55b3",
+          "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
+          "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
+          "source": "Hotel Dive",
+          "source_name": "Hotel Dive",
+          "site_id": "hoteldive",
+          "published_at": "2026-12-16T14:15:41Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8357,
+      "importance": 0.5696,
+      "importance_score": 0.8357,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.8482,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-16T14:15:41Z",
+      "latest_at": "2026-12-16T14:15:41Z",
+      "primary_item": {
+        "id": "hotelitem_87ce835d55b3",
+        "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
+        "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
         "source": "Hotel Dive",
         "source_name": "Hotel Dive"
       }
@@ -961,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8375,
-      "importance": 0.5093,
-      "importance_score": 0.8375,
+      "score": 0.8351,
+      "importance": 0.5076,
+      "importance_score": 0.8351,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5464,
+        "recency": 0.5382,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -983,65 +1042,6 @@
         "url": "https://www.hotelmanagement.net/resource/discover-ultimate-guest-entertainment-experience",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
-      }
-    },
-    {
-      "story_id": "story_87ce835d55b3",
-      "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
-      "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
-      "primary_url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
-      "source": "Hotel Dive",
-      "source_name": "Hotel Dive",
-      "sources": [
-        {
-          "id": "hotelitem_87ce835d55b3",
-          "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
-          "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-16T14:15:41Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Dive"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_87ce835d55b3",
-          "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
-          "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-16T14:15:41Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8373,
-      "importance": 0.5713,
-      "importance_score": 0.8373,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8563,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-16T14:15:41Z",
-      "latest_at": "2026-12-16T14:15:41Z",
-      "primary_item": {
-        "id": "hotelitem_87ce835d55b3",
-        "title": "First Hospitality adds New Mexico hotel amid Southwest expansion",
-        "url": "https://www.hoteldive.com/news/first-hospitality-adds-new-mexico-hotel/886007/",
-        "source": "Hotel Dive",
-        "source_name": "Hotel Dive"
       }
     },
     {
@@ -1079,14 +1079,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8341,
-      "importance": 0.5683,
-      "importance_score": 0.8341,
+      "score": 0.8317,
+      "importance": 0.5666,
+      "importance_score": 0.8317,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8413,
+        "recency": 0.8331,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1138,14 +1138,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.826,
-      "importance": 0.5014,
-      "importance_score": 0.826,
+      "score": 0.8236,
+      "importance": 0.4998,
+      "importance_score": 0.8236,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5069,
+        "recency": 0.4988,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1177,7 +1177,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1192,7 +1192,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1211,8 +1211,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -1236,7 +1236,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1251,7 +1251,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1270,8 +1270,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_bab64c1bf2d8",
         "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
@@ -1295,7 +1295,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1310,7 +1310,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1329,8 +1329,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1354,7 +1354,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1369,7 +1369,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1388,8 +1388,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_c49651e33f20",
         "title": "Agoda and GSTC Deliver Thailand’s First Acce ... Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand’s f ... November 24, 2026 / Sustainability",
@@ -1413,7 +1413,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1428,7 +1428,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1447,8 +1447,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_5d77eb803d03",
         "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
@@ -1472,7 +1472,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1487,7 +1487,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1506,8 +1506,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_2732796fe008",
         "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
@@ -1531,7 +1531,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1546,7 +1546,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1565,8 +1565,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_e08f8ec4eadf",
         "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
@@ -1590,7 +1590,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1605,7 +1605,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1624,8 +1624,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_bedbb8aa5914",
         "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
@@ -1649,7 +1649,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1664,7 +1664,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1683,8 +1683,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_950f979327ad",
         "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
@@ -1708,7 +1708,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "source_count": 1,
@@ -1723,7 +1723,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-23T01:26:41.501100Z"
+          "published_at": "2026-12-23T10:14:34.504715Z"
         }
       ],
       "item_count": 1,
@@ -1742,8 +1742,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-23T01:26:41.501100Z",
-      "latest_at": "2026-12-23T01:26:41.501100Z",
+      "earliest_at": "2026-12-23T10:14:34.504715Z",
+      "latest_at": "2026-12-23T10:14:34.504715Z",
       "primary_item": {
         "id": "hotelitem_3ccc91f35255",
         "title": "五协会联合倡议：文明携宠出行  共筑和谐消费 近年来，为满足消费者携宠消费需求，部分商场、酒店、餐厅等经营场所与交通运输经营者提供携宠服务，允许消费者携带宠物进入。与此同时，宠物触碰公用餐具、个别消费者违规携宠进入食品生鲜区等不文明行为也引发了社会热议和其他消费者质疑。为营造和谐消费环境，中国消费者协会、中国连锁经营协会、中国饭店协会、中国交通运输协会、中国市场监管学会联合发出如下倡议：",
@@ -1753,21 +1753,21 @@
       }
     },
     {
-      "story_id": "story_252ae3a7c217",
-      "title": "飞猪App上线芝麻800用户专属权益：机票错购可改、酒店当晚 8 点前可退",
-      "url": "https://www.traveldaily.cn/article/191194",
-      "primary_url": "https://www.traveldaily.cn/article/191194",
+      "story_id": "story_e00ed6527160",
+      "title": "飞猪《2026年旅行AI指数》：Token消耗涨10倍，AI办事为用户省了20万小时",
+      "url": "https://www.traveldaily.cn/article/191197",
+      "primary_url": "https://www.traveldaily.cn/article/191197",
       "source": "环球旅讯 TravelDaily",
       "source_name": "环球旅讯 TravelDaily",
       "sources": [
         {
-          "id": "hotelitem_252ae3a7c217",
-          "title": "飞猪App上线芝麻800用户专属权益：机票错购可改、酒店当晚 8 点前可退",
-          "url": "https://www.traveldaily.cn/article/191194",
+          "id": "hotelitem_e00ed6527160",
+          "title": "飞猪《2026年旅行AI指数》：Token消耗涨10倍，AI办事为用户省了20万小时",
+          "url": "https://www.traveldaily.cn/article/191197",
           "source": "环球旅讯 TravelDaily",
           "source_name": "环球旅讯 TravelDaily",
           "site_id": "traveldaily",
-          "published_at": "2026-12-22T14:22:23Z"
+          "published_at": "2026-12-23T16:25:35Z"
         }
       ],
       "source_count": 1,
@@ -1776,37 +1776,37 @@
       ],
       "items": [
         {
-          "id": "hotelitem_252ae3a7c217",
-          "title": "飞猪App上线芝麻800用户专属权益：机票错购可改、酒店当晚 8 点前可退",
-          "url": "https://www.traveldaily.cn/article/191194",
+          "id": "hotelitem_e00ed6527160",
+          "title": "飞猪《2026年旅行AI指数》：Token消耗涨10倍，AI办事为用户省了20万小时",
+          "url": "https://www.traveldaily.cn/article/191197",
           "source": "环球旅讯 TravelDaily",
           "source_name": "环球旅讯 TravelDaily",
           "site_id": "traveldaily",
-          "published_at": "2026-12-22T14:22:23Z"
+          "published_at": "2026-12-23T16:25:35Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.808,
-      "importance": 0.5979,
-      "importance_score": 0.808,
+      "score": 0.81,
+      "importance": 0.6,
+      "importance_score": 0.81,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9897,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-22T14:22:23Z",
-      "latest_at": "2026-12-22T14:22:23Z",
+      "earliest_at": "2026-12-23T16:25:35Z",
+      "latest_at": "2026-12-23T16:25:35Z",
       "primary_item": {
-        "id": "hotelitem_252ae3a7c217",
-        "title": "飞猪App上线芝麻800用户专属权益：机票错购可改、酒店当晚 8 点前可退",
-        "url": "https://www.traveldaily.cn/article/191194",
+        "id": "hotelitem_e00ed6527160",
+        "title": "飞猪《2026年旅行AI指数》：Token消耗涨10倍，AI办事为用户省了20万小时",
+        "url": "https://www.traveldaily.cn/article/191197",
         "source": "环球旅讯 TravelDaily",
         "source_name": "环球旅讯 TravelDaily"
       }
