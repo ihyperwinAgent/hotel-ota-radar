@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:34:28.477342Z",
+  "generated_at": "2026-12-29T07:15:53.661483Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9277,
-      "importance": 0.5976,
-      "importance_score": 0.9277,
+      "score": 0.9261,
+      "importance": 0.596,
+      "importance_score": 0.9261,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9879,
+        "recency": 0.9798,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -60,6 +60,65 @@
         "url": "https://www.pinchain.com/article/354578",
         "source": "品橙旅游",
         "source_name": "品橙旅游"
+      }
+    },
+    {
+      "story_id": "story_42b98a13cbcf",
+      "title": "6人游定制旅行2026年营收增长25% 发布全新宣传片《两个梦想》",
+      "url": "https://www.traveldaily.cn/article/191226",
+      "primary_url": "https://www.traveldaily.cn/article/191226",
+      "source": "环球旅讯 TravelDaily",
+      "source_name": "环球旅讯 TravelDaily",
+      "sources": [
+        {
+          "id": "hotelitem_42b98a13cbcf",
+          "title": "6人游定制旅行2026年营收增长25% 发布全新宣传片《两个梦想》",
+          "url": "https://www.traveldaily.cn/article/191226",
+          "source": "环球旅讯 TravelDaily",
+          "source_name": "环球旅讯 TravelDaily",
+          "site_id": "traveldaily",
+          "published_at": "2026-12-29T10:25:09Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "环球旅讯 TravelDaily"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_42b98a13cbcf",
+          "title": "6人游定制旅行2026年营收增长25% 发布全新宣传片《两个梦想》",
+          "url": "https://www.traveldaily.cn/article/191226",
+          "source": "环球旅讯 TravelDaily",
+          "source_name": "环球旅讯 TravelDaily",
+          "site_id": "traveldaily",
+          "published_at": "2026-12-29T10:25:09Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.9225,
+      "importance": 0.6,
+      "importance_score": 0.9225,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-29T10:25:09Z",
+      "latest_at": "2026-12-29T10:25:09Z",
+      "primary_item": {
+        "id": "hotelitem_42b98a13cbcf",
+        "title": "6人游定制旅行2026年营收增长25% 发布全新宣传片《两个梦想》",
+        "url": "https://www.traveldaily.cn/article/191226",
+        "source": "环球旅讯 TravelDaily",
+        "source_name": "环球旅讯 TravelDaily"
       }
     },
     {
@@ -97,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9163,
-      "importance": 0.5754,
-      "importance_score": 0.9163,
+      "score": 0.9147,
+      "importance": 0.5738,
+      "importance_score": 0.9147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8771,
+        "recency": 0.869,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9086,
-      "importance": 0.5856,
-      "importance_score": 0.9086,
+      "score": 0.9071,
+      "importance": 0.584,
+      "importance_score": 0.9071,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9282,
+        "recency": 0.9201,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8878,
-      "importance": 0.5538,
-      "importance_score": 0.8878,
+      "score": 0.8855,
+      "importance": 0.5522,
+      "importance_score": 0.8855,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7689,
+        "recency": 0.7609,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -254,7 +313,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -263,7 +322,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 2,
@@ -278,7 +337,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -287,7 +346,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 2,
@@ -307,8 +366,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_cff731c4d16e",
         "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
@@ -332,7 +391,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -341,7 +400,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 2,
@@ -356,7 +415,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -365,7 +424,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 2,
@@ -385,8 +444,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -410,7 +469,7 @@
           "source": "文化和旅游部",
           "source_name": "文化和旅游部",
           "site_id": "mct",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -425,7 +484,7 @@
           "source": "文化和旅游部",
           "source_name": "文化和旅游部",
           "site_id": "mct",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -444,8 +503,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_e24d4db30ded",
         "title": "文化和旅游部元旦、春节假期出游提示",
@@ -489,14 +548,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.855,
-      "importance": 0.482,
-      "importance_score": 0.855,
+      "score": 0.8526,
+      "importance": 0.4804,
+      "importance_score": 0.8526,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.41,
+        "recency": 0.4019,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -548,14 +607,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.844,
-      "importance": 0.5239,
-      "importance_score": 0.844,
+      "score": 0.8417,
+      "importance": 0.5223,
+      "importance_score": 0.8417,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6197,
+        "recency": 0.6117,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -607,14 +666,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8427,
-      "importance": 0.5231,
-      "importance_score": 0.8427,
+      "score": 0.8404,
+      "importance": 0.5214,
+      "importance_score": 0.8404,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.6153,
+        "recency": 0.6072,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -666,14 +725,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8386,
-      "importance": 0.5726,
-      "importance_score": 0.8386,
+      "score": 0.8371,
+      "importance": 0.571,
+      "importance_score": 0.8371,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8632,
+        "recency": 0.8551,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -725,14 +784,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8386,
-      "importance": 0.5727,
-      "importance_score": 0.8386,
+      "score": 0.8371,
+      "importance": 0.571,
+      "importance_score": 0.8371,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8633,
+        "recency": 0.8552,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -784,14 +843,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8328,
-      "importance": 0.5674,
-      "importance_score": 0.8328,
+      "score": 0.8304,
+      "importance": 0.5658,
+      "importance_score": 0.8304,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8368,
+        "recency": 0.8288,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -843,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8282,
-      "importance": 0.5029,
-      "importance_score": 0.8282,
+      "score": 0.8258,
+      "importance": 0.5013,
+      "importance_score": 0.8258,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5145,
+        "recency": 0.5065,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -902,14 +961,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8281,
-      "importance": 0.5028,
-      "importance_score": 0.8281,
+      "score": 0.8257,
+      "importance": 0.5012,
+      "importance_score": 0.8257,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5142,
+        "recency": 0.5062,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -961,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8266,
-      "importance": 0.5758,
-      "importance_score": 0.8266,
+      "score": 0.8251,
+      "importance": 0.5742,
+      "importance_score": 0.8251,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8788,
+        "recency": 0.8708,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1020,14 +1079,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8223,
-      "importance": 0.5713,
-      "importance_score": 0.8223,
+      "score": 0.8208,
+      "importance": 0.5697,
+      "importance_score": 0.8208,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8564,
+        "recency": 0.8484,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1045,21 +1104,21 @@
       }
     },
     {
-      "story_id": "story_13b82adcdeb9",
-      "title": "飞猪发布2026年“酷旅行”清单",
-      "url": "https://www.pinchain.com/article/354563",
-      "primary_url": "https://www.pinchain.com/article/354563",
+      "story_id": "story_a9e04f64cb5c",
+      "title": "美团：超五成受访者偏爱“两年内”新酒店",
+      "url": "https://www.pinchain.com/article/354590",
+      "primary_url": "https://www.pinchain.com/article/354590",
       "source": "品橙旅游",
       "source_name": "品橙旅游",
       "sources": [
         {
-          "id": "hotelitem_13b82adcdeb9",
-          "title": "飞猪发布2026年“酷旅行”清单",
-          "url": "https://www.pinchain.com/article/354563",
+          "id": "hotelitem_a9e04f64cb5c",
+          "title": "美团：超五成受访者偏爱“两年内”新酒店",
+          "url": "https://www.pinchain.com/article/354590",
           "source": "品橙旅游",
           "source_name": "品橙旅游",
           "site_id": "pinchain",
-          "published_at": "2026-12-28T07:38:46Z"
+          "published_at": "2026-12-29T06:29:02Z"
         }
       ],
       "source_count": 1,
@@ -1068,37 +1127,96 @@
       ],
       "items": [
         {
-          "id": "hotelitem_13b82adcdeb9",
-          "title": "飞猪发布2026年“酷旅行”清单",
-          "url": "https://www.pinchain.com/article/354563",
+          "id": "hotelitem_a9e04f64cb5c",
+          "title": "美团：超五成受访者偏爱“两年内”新酒店",
+          "url": "https://www.pinchain.com/article/354590",
           "source": "品橙旅游",
           "source_name": "品橙旅游",
           "site_id": "pinchain",
-          "published_at": "2026-12-28T07:38:46Z"
+          "published_at": "2026-12-29T06:29:02Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8148,
-      "importance": 0.5972,
-      "importance_score": 0.8148,
+      "score": 0.8174,
+      "importance": 0.5999,
+      "importance_score": 0.8174,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9862,
+        "recency": 0.9993,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T07:38:46Z",
-      "latest_at": "2026-12-28T07:38:46Z",
+      "earliest_at": "2026-12-29T06:29:02Z",
+      "latest_at": "2026-12-29T06:29:02Z",
       "primary_item": {
-        "id": "hotelitem_13b82adcdeb9",
-        "title": "飞猪发布2026年“酷旅行”清单",
-        "url": "https://www.pinchain.com/article/354563",
+        "id": "hotelitem_a9e04f64cb5c",
+        "title": "美团：超五成受访者偏爱“两年内”新酒店",
+        "url": "https://www.pinchain.com/article/354590",
+        "source": "品橙旅游",
+        "source_name": "品橙旅游"
+      }
+    },
+    {
+      "story_id": "story_450d52c0ef2f",
+      "title": "同程旅行 2026 旅行榜:上海位列入境游城市榜首",
+      "url": "https://www.pinchain.com/article/354594",
+      "primary_url": "https://www.pinchain.com/article/354594",
+      "source": "品橙旅游",
+      "source_name": "品橙旅游",
+      "sources": [
+        {
+          "id": "hotelitem_450d52c0ef2f",
+          "title": "同程旅行 2026 旅行榜:上海位列入境游城市榜首",
+          "url": "https://www.pinchain.com/article/354594",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-29T06:56:40Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "品橙旅游"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_450d52c0ef2f",
+          "title": "同程旅行 2026 旅行榜:上海位列入境游城市榜首",
+          "url": "https://www.pinchain.com/article/354594",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-29T06:56:40Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8174,
+      "importance": 0.5999,
+      "importance_score": 0.8174,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9997,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-29T06:56:40Z",
+      "latest_at": "2026-12-29T06:56:40Z",
+      "primary_item": {
+        "id": "hotelitem_450d52c0ef2f",
+        "title": "同程旅行 2026 旅行榜:上海位列入境游城市榜首",
+        "url": "https://www.pinchain.com/article/354594",
         "source": "品橙旅游",
         "source_name": "品橙旅游"
       }
@@ -1118,7 +1236,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1133,7 +1251,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1152,8 +1270,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -1177,7 +1295,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1192,7 +1310,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1211,8 +1329,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_bab64c1bf2d8",
         "title": "Agoda Reveals Top 5 Winter Onsen Destination ... Digital travel platform Agoda has revealed the top five most popular onsen destinations in Japan among ... December 3, 2026 / Travel Trends",
@@ -1236,7 +1354,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1251,7 +1369,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1270,8 +1388,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1295,7 +1413,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1310,7 +1428,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1329,8 +1447,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_5d77eb803d03",
         "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
@@ -1354,7 +1472,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1369,7 +1487,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1388,8 +1506,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_2db1a5c95e4e",
         "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
@@ -1413,7 +1531,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1428,7 +1546,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1447,8 +1565,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_2732796fe008",
         "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
@@ -1472,7 +1590,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1487,7 +1605,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1506,8 +1624,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_e08f8ec4eadf",
         "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
@@ -1531,7 +1649,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1546,7 +1664,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1565,8 +1683,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_bedbb8aa5914",
         "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
@@ -1590,7 +1708,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1605,7 +1723,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1624,8 +1742,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_950f979327ad",
         "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
@@ -1649,7 +1767,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "source_count": 1,
@@ -1664,7 +1782,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-28T22:34:28.477342Z"
+          "published_at": "2026-12-29T07:15:53.661483Z"
         }
       ],
       "item_count": 1,
@@ -1683,132 +1801,14 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-28T22:34:28.477342Z",
-      "latest_at": "2026-12-28T22:34:28.477342Z",
+      "earliest_at": "2026-12-29T07:15:53.661483Z",
+      "latest_at": "2026-12-29T07:15:53.661483Z",
       "primary_item": {
         "id": "hotelitem_3ccc91f35255",
         "title": "五协会联合倡议：文明携宠出行  共筑和谐消费 近年来，为满足消费者携宠消费需求，部分商场、酒店、餐厅等经营场所与交通运输经营者提供携宠服务，允许消费者携带宠物进入。与此同时，宠物触碰公用餐具、个别消费者违规携宠进入食品生鲜区等不文明行为也引发了社会热议和其他消费者质疑。为营造和谐消费环境，中国消费者协会、中国连锁经营协会、中国饭店协会、中国交通运输协会、中国市场监管学会联合发出如下倡议：",
         "url": "https://www.chinahotel.org.cn/articles/18128",
         "source": "中国饭店协会",
         "source_name": "中国饭店协会"
-      }
-    },
-    {
-      "story_id": "story_fbaf3f4bd623",
-      "title": "以生态合力穿越行业周期 艺龙酒店科技5年5000店锻造“五边形”增长模型",
-      "url": "https://www.traveldaily.cn/article/191224",
-      "primary_url": "https://www.traveldaily.cn/article/191224",
-      "source": "环球旅讯 TravelDaily",
-      "source_name": "环球旅讯 TravelDaily",
-      "sources": [
-        {
-          "id": "hotelitem_fbaf3f4bd623",
-          "title": "以生态合力穿越行业周期 艺龙酒店科技5年5000店锻造“五边形”增长模型",
-          "url": "https://www.traveldaily.cn/article/191224",
-          "source": "环球旅讯 TravelDaily",
-          "source_name": "环球旅讯 TravelDaily",
-          "site_id": "traveldaily",
-          "published_at": "2026-12-28T19:23:58Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "环球旅讯 TravelDaily"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_fbaf3f4bd623",
-          "title": "以生态合力穿越行业周期 艺龙酒店科技5年5000店锻造“五边形”增长模型",
-          "url": "https://www.traveldaily.cn/article/191224",
-          "source": "环球旅讯 TravelDaily",
-          "source_name": "环球旅讯 TravelDaily",
-          "site_id": "traveldaily",
-          "published_at": "2026-12-28T19:23:58Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8094,
-      "importance": 0.5994,
-      "importance_score": 0.8094,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.9971,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-28T19:23:58Z",
-      "latest_at": "2026-12-28T19:23:58Z",
-      "primary_item": {
-        "id": "hotelitem_fbaf3f4bd623",
-        "title": "以生态合力穿越行业周期 艺龙酒店科技5年5000店锻造“五边形”增长模型",
-        "url": "https://www.traveldaily.cn/article/191224",
-        "source": "环球旅讯 TravelDaily",
-        "source_name": "环球旅讯 TravelDaily"
-      }
-    },
-    {
-      "story_id": "story_21136e4b36d7",
-      "title": "LivAway Suites appoints chief commercial officer",
-      "url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
-      "primary_url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
-      "source": "Hotel Dive",
-      "source_name": "Hotel Dive",
-      "sources": [
-        {
-          "id": "hotelitem_21136e4b36d7",
-          "title": "LivAway Suites appoints chief commercial officer",
-          "url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-17T14:05:51Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Dive"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_21136e4b36d7",
-          "title": "LivAway Suites appoints chief commercial officer",
-          "url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
-          "source": "Hotel Dive",
-          "source_name": "Hotel Dive",
-          "site_id": "hoteldive",
-          "published_at": "2026-12-17T14:05:51Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8066,
-      "importance": 0.5495,
-      "importance_score": 0.8066,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.7477,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T14:05:51Z",
-      "latest_at": "2026-12-17T14:05:51Z",
-      "primary_item": {
-        "id": "hotelitem_21136e4b36d7",
-        "title": "LivAway Suites appoints chief commercial officer",
-        "url": "https://www.hoteldive.com/news/livaway-suites-appoints-chief-commercial-officer/886142/",
-        "source": "Hotel Dive",
-        "source_name": "Hotel Dive"
       }
     }
   ]
