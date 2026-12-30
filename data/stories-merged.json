@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:25:27.738191Z",
+  "generated_at": "2026-12-30T23:40:54.530737Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9544,
-      "importance": 0.5994,
-      "importance_score": 0.9544,
+      "score": 0.9536,
+      "importance": 0.5986,
+      "importance_score": 0.9536,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9969,
+        "recency": 0.993,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -97,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9166,
-      "importance": 0.5939,
-      "importance_score": 0.9166,
+      "score": 0.9158,
+      "importance": 0.5931,
+      "importance_score": 0.9158,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9694,
+        "recency": 0.9655,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9074,
-      "importance": 0.5671,
-      "importance_score": 0.9074,
+      "score": 0.9062,
+      "importance": 0.5663,
+      "importance_score": 0.9062,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8355,
+        "recency": 0.8316,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9006,
-      "importance": 0.5773,
-      "importance_score": 0.9006,
+      "score": 0.8999,
+      "importance": 0.5765,
+      "importance_score": 0.8999,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8866,
+        "recency": 0.8827,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -254,7 +254,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -263,7 +263,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 2,
@@ -278,7 +278,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -287,7 +287,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 2,
@@ -307,8 +307,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_cff731c4d16e",
         "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
@@ -332,7 +332,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -341,7 +341,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 2,
@@ -356,7 +356,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -365,7 +365,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 2,
@@ -385,8 +385,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -410,7 +410,7 @@
           "source": "文化和旅游部",
           "source_name": "文化和旅游部",
           "site_id": "mct",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -425,7 +425,7 @@
           "source": "文化和旅游部",
           "source_name": "文化和旅游部",
           "site_id": "mct",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -444,8 +444,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_e24d4db30ded",
         "title": "文化和旅游部元旦、春节假期出游提示",
@@ -489,14 +489,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8489,
-      "importance": 0.5989,
-      "importance_score": 0.8489,
+      "score": 0.8481,
+      "importance": 0.5981,
+      "importance_score": 0.8481,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9943,
+        "recency": 0.9904,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -548,14 +548,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8445,
-      "importance": 0.5943,
-      "importance_score": 0.8445,
+      "score": 0.8437,
+      "importance": 0.5935,
+      "importance_score": 0.8437,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9715,
+        "recency": 0.9675,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -607,14 +607,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8428,
-      "importance": 0.4737,
-      "importance_score": 0.8428,
+      "score": 0.8417,
+      "importance": 0.4729,
+      "importance_score": 0.8417,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.3685,
+        "recency": 0.3645,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -666,14 +666,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8319,
-      "importance": 0.5156,
-      "importance_score": 0.8319,
+      "score": 0.8307,
+      "importance": 0.5148,
+      "importance_score": 0.8307,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5782,
+        "recency": 0.5742,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -725,14 +725,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8306,
-      "importance": 0.5147,
-      "importance_score": 0.8306,
+      "score": 0.8294,
+      "importance": 0.514,
+      "importance_score": 0.8294,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5737,
+        "recency": 0.5698,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -747,65 +747,6 @@
         "url": "https://lodgingmagazine.com/signia-hilton-indianapolis-represents-the-brands-first-hotel-in-the-midwest-and-indianapolis/",
         "source": "Lodging Magazine",
         "source_name": "Lodging Magazine"
-      }
-    },
-    {
-      "story_id": "story_d2323c24a7ed",
-      "title": "Hotel Management's 2026 top lists",
-      "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
-      "primary_url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
-      "source": "Hotel Management",
-      "source_name": "Hotel Management",
-      "sources": [
-        {
-          "id": "hotelitem_d2323c24a7ed",
-          "title": "Hotel Management's 2026 top lists",
-          "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-22T18:47:28Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hotel Management"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_d2323c24a7ed",
-          "title": "Hotel Management's 2026 top lists",
-          "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
-          "source": "Hotel Management",
-          "source_name": "Hotel Management",
-          "site_id": "hotelmgmt",
-          "published_at": "2026-12-22T18:47:28Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8283,
-      "importance": 0.5643,
-      "importance_score": 0.8283,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8216,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T18:47:28Z",
-      "latest_at": "2026-12-22T18:47:28Z",
-      "primary_item": {
-        "id": "hotelitem_d2323c24a7ed",
-        "title": "Hotel Management's 2026 top lists",
-        "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
-        "source": "Hotel Management",
-        "source_name": "Hotel Management"
       }
     },
     {
@@ -843,14 +784,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8283,
-      "importance": 0.5643,
-      "importance_score": 0.8283,
+      "score": 0.8272,
+      "importance": 0.5636,
+      "importance_score": 0.8272,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8217,
+        "recency": 0.8178,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -863,6 +804,65 @@
         "id": "hotelitem_09d8a176197d",
         "title": "Delight guests and drive revenue with OnStream",
         "url": "https://www.hotelmanagement.net/resource/delight-guests-and-drive-revenue-onstream-1",
+        "source": "Hotel Management",
+        "source_name": "Hotel Management"
+      }
+    },
+    {
+      "story_id": "story_d2323c24a7ed",
+      "title": "Hotel Management's 2026 top lists",
+      "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+      "primary_url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+      "source": "Hotel Management",
+      "source_name": "Hotel Management",
+      "sources": [
+        {
+          "id": "hotelitem_d2323c24a7ed",
+          "title": "Hotel Management's 2026 top lists",
+          "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-22T18:47:28Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hotel Management"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_d2323c24a7ed",
+          "title": "Hotel Management's 2026 top lists",
+          "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+          "source": "Hotel Management",
+          "source_name": "Hotel Management",
+          "site_id": "hotelmgmt",
+          "published_at": "2026-12-22T18:47:28Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8271,
+      "importance": 0.5635,
+      "importance_score": 0.8271,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.8177,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T18:47:28Z",
+      "latest_at": "2026-12-22T18:47:28Z",
+      "primary_item": {
+        "id": "hotelitem_d2323c24a7ed",
+        "title": "Hotel Management's 2026 top lists",
+        "url": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
         "source": "Hotel Management",
         "source_name": "Hotel Management"
       }
@@ -902,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8206,
-      "importance": 0.5591,
-      "importance_score": 0.8206,
+      "score": 0.8194,
+      "importance": 0.5583,
+      "importance_score": 0.8194,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.7953,
+        "recency": 0.7914,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -961,14 +961,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8179,
-      "importance": 0.5675,
-      "importance_score": 0.8179,
+      "score": 0.8167,
+      "importance": 0.5667,
+      "importance_score": 0.8167,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8373,
+        "recency": 0.8334,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1020,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.816,
-      "importance": 0.4946,
-      "importance_score": 0.816,
+      "score": 0.8148,
+      "importance": 0.4938,
+      "importance_score": 0.8148,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.473,
+        "recency": 0.4691,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1079,14 +1079,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8159,
-      "importance": 0.4945,
-      "importance_score": 0.8159,
+      "score": 0.8147,
+      "importance": 0.4937,
+      "importance_score": 0.8147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.4727,
+        "recency": 0.4687,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1118,7 +1118,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1133,7 +1133,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1152,8 +1152,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_74b14c5525a2",
         "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
@@ -1177,7 +1177,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1192,7 +1192,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1211,8 +1211,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_138c6d96fddc",
         "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
@@ -1236,7 +1236,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1251,7 +1251,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1270,8 +1270,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_70ff67fbd50a",
         "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
@@ -1295,7 +1295,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1310,7 +1310,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1329,8 +1329,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_5d77eb803d03",
         "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
@@ -1354,7 +1354,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1369,7 +1369,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1388,8 +1388,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_2db1a5c95e4e",
         "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
@@ -1413,7 +1413,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1428,7 +1428,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1447,8 +1447,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_2732796fe008",
         "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
@@ -1472,7 +1472,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1487,7 +1487,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1506,8 +1506,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_e08f8ec4eadf",
         "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
@@ -1531,7 +1531,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1546,7 +1546,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1565,8 +1565,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_bedbb8aa5914",
         "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
@@ -1590,7 +1590,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1605,7 +1605,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1624,73 +1624,14 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_950f979327ad",
         "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
         "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
         "source": "Agoda",
         "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_3d904ff938e3",
-      "title": "Village Hotel Club appoints former itsu finance chief as CFO",
-      "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
-      "primary_url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
-      "source": "Boutique Hotel News",
-      "source_name": "Boutique Hotel News",
-      "sources": [
-        {
-          "id": "hotelitem_3d904ff938e3",
-          "title": "Village Hotel Club appoints former itsu finance chief as CFO",
-          "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
-          "source": "Boutique Hotel News",
-          "source_name": "Boutique Hotel News",
-          "site_id": "boutiquehotel",
-          "published_at": "2026-12-22T11:31:14Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Boutique Hotel News"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_3d904ff938e3",
-          "title": "Village Hotel Club appoints former itsu finance chief as CFO",
-          "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
-          "source": "Boutique Hotel News",
-          "source_name": "Boutique Hotel News",
-          "site_id": "boutiquehotel",
-          "published_at": "2026-12-22T11:31:14Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8113,
-      "importance": 0.563,
-      "importance_score": 0.8113,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.8149,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T11:31:14Z",
-      "latest_at": "2026-12-22T11:31:14Z",
-      "primary_item": {
-        "id": "hotelitem_3d904ff938e3",
-        "title": "Village Hotel Club appoints former itsu finance chief as CFO",
-        "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
-        "source": "Boutique Hotel News",
-        "source_name": "Boutique Hotel News"
       }
     },
     {
@@ -1728,14 +1669,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8113,
-      "importance": 0.5936,
-      "importance_score": 0.8113,
+      "score": 0.8105,
+      "importance": 0.5928,
+      "importance_score": 0.8105,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9679,
+        "recency": 0.9639,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1753,6 +1694,65 @@
       }
     },
     {
+      "story_id": "story_3d904ff938e3",
+      "title": "Village Hotel Club appoints former itsu finance chief as CFO",
+      "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
+      "primary_url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_3d904ff938e3",
+          "title": "Village Hotel Club appoints former itsu finance chief as CFO",
+          "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-22T11:31:14Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_3d904ff938e3",
+          "title": "Village Hotel Club appoints former itsu finance chief as CFO",
+          "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-22T11:31:14Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8102,
+      "importance": 0.5622,
+      "importance_score": 0.8102,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.811,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-22T11:31:14Z",
+      "latest_at": "2026-12-22T11:31:14Z",
+      "primary_item": {
+        "id": "hotelitem_3d904ff938e3",
+        "title": "Village Hotel Club appoints former itsu finance chief as CFO",
+        "url": "https://boutiquehotelnews.com/news/movers-and-shakers/village-hotel-club-oli-williams/?utm_source=rss&utm_medium=rss&utm_campaign=village-hotel-club-oli-williams",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
+      }
+    },
+    {
       "story_id": "story_e1212207fe71",
       "title": "指数发布 | 中国住宿业消费指数报告（2026年11月）发布 为贯彻落实提振消费相关政策，真实反映中国住宿餐饮业市场消费情况，以数据引导促消费政策精准发力，为行业发展提供参考建议，中国饭店协会每月公开发布“中国饭店业消费指数体系”，包含“中国住宿业消费指数（China Hotel Industry Consumption Index, HCI）”与“中国餐饮业消费指数（China Catering Industry Consumption Index, CCI）”，欢迎关注。\n本篇发布的是“中国住宿业消费指数”。",
       "url": "https://www.chinahotel.org.cn/articles/18144",
@@ -1767,7 +1767,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "source_count": 1,
@@ -1782,7 +1782,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-30T19:25:27.738191Z"
+          "published_at": "2026-12-30T23:40:54.530737Z"
         }
       ],
       "item_count": 1,
@@ -1801,8 +1801,8 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-30T19:25:27.738191Z",
-      "latest_at": "2026-12-30T19:25:27.738191Z",
+      "earliest_at": "2026-12-30T23:40:54.530737Z",
+      "latest_at": "2026-12-30T23:40:54.530737Z",
       "primary_item": {
         "id": "hotelitem_e1212207fe71",
         "title": "指数发布 | 中国住宿业消费指数报告（2026年11月）发布 为贯彻落实提振消费相关政策，真实反映中国住宿餐饮业市场消费情况，以数据引导促消费政策精准发力，为行业发展提供参考建议，中国饭店协会每月公开发布“中国饭店业消费指数体系”，包含“中国住宿业消费指数（China Hotel Industry Consumption Index, HCI）”与“中国餐饮业消费指数（China Catering Industry Consumption Index, CCI）”，欢迎关注。\n本篇发布的是“中国住宿业消费指数”。",
