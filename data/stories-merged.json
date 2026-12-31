@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:35:07.726307Z",
+  "generated_at": "2026-12-31T17:16:15.936289Z",
   "window_hours": 1080,
   "total_stories": 30,
   "stories": [
@@ -39,13 +39,13 @@
       "item_count": 1,
       "duplicate_count": 1,
       "score": 1.0,
-      "importance": 0.5975,
+      "importance": 0.5955,
       "importance_score": 1.0,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9875,
+        "recency": 0.9776,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -97,14 +97,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9524,
-      "importance": 0.5973,
-      "importance_score": 0.9524,
+      "score": 0.9505,
+      "importance": 0.5953,
+      "importance_score": 0.9505,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9866,
+        "recency": 0.9767,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -156,14 +156,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9146,
-      "importance": 0.5918,
-      "importance_score": 0.9146,
+      "score": 0.9127,
+      "importance": 0.5898,
+      "importance_score": 0.9127,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9591,
+        "recency": 0.9492,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -215,14 +215,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.9044,
-      "importance": 0.565,
-      "importance_score": 0.9044,
+      "score": 0.9015,
+      "importance": 0.5631,
+      "importance_score": 0.9015,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8252,
+        "recency": 0.8153,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -274,14 +274,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8986,
-      "importance": 0.5753,
-      "importance_score": 0.8986,
+      "score": 0.8967,
+      "importance": 0.5733,
+      "importance_score": 0.8967,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8763,
+        "recency": 0.8664,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -294,6 +294,124 @@
         "id": "hotelitem_f89b6d4608fd",
         "title": "AI火热，旅游创投融资为何越来越冷？",
         "url": "https://www.traveldaily.cn/article/191218",
+        "source": "环球旅讯 TravelDaily",
+        "source_name": "环球旅讯 TravelDaily"
+      }
+    },
+    {
+      "story_id": "story_cc6db2e1cc46",
+      "title": "北京北辰丽思卡尔顿酒店将于2027年1月正式开业",
+      "url": "https://www.pinchain.com/article/354662",
+      "primary_url": "https://www.pinchain.com/article/354662",
+      "source": "品橙旅游",
+      "source_name": "品橙旅游",
+      "sources": [
+        {
+          "id": "hotelitem_cc6db2e1cc46",
+          "title": "北京北辰丽思卡尔顿酒店将于2027年1月正式开业",
+          "url": "https://www.pinchain.com/article/354662",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-31T10:51:42Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "品橙旅游"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_cc6db2e1cc46",
+          "title": "北京北辰丽思卡尔顿酒店将于2027年1月正式开业",
+          "url": "https://www.pinchain.com/article/354662",
+          "source": "品橙旅游",
+          "source_name": "品橙旅游",
+          "site_id": "pinchain",
+          "published_at": "2026-12-31T10:51:42Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8839,
+      "importance": 0.5988,
+      "importance_score": 0.8839,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9941,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T10:51:42Z",
+      "latest_at": "2026-12-31T10:51:42Z",
+      "primary_item": {
+        "id": "hotelitem_cc6db2e1cc46",
+        "title": "北京北辰丽思卡尔顿酒店将于2027年1月正式开业",
+        "url": "https://www.pinchain.com/article/354662",
+        "source": "品橙旅游",
+        "source_name": "品橙旅游"
+      }
+    },
+    {
+      "story_id": "story_54775febf273",
+      "title": "华为和丽呈达成战略合作，星河AI安心酒店网络落地丽呈璀际酒店",
+      "url": "https://www.traveldaily.cn/article/191252",
+      "primary_url": "https://www.traveldaily.cn/article/191252",
+      "source": "环球旅讯 TravelDaily",
+      "source_name": "环球旅讯 TravelDaily",
+      "sources": [
+        {
+          "id": "hotelitem_54775febf273",
+          "title": "华为和丽呈达成战略合作，星河AI安心酒店网络落地丽呈璀际酒店",
+          "url": "https://www.traveldaily.cn/article/191252",
+          "source": "环球旅讯 TravelDaily",
+          "source_name": "环球旅讯 TravelDaily",
+          "site_id": "traveldaily",
+          "published_at": "2026-12-31T14:30:39Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "环球旅讯 TravelDaily"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_54775febf273",
+          "title": "华为和丽呈达成战略合作，星河AI安心酒店网络落地丽呈璀际酒店",
+          "url": "https://www.traveldaily.cn/article/191252",
+          "source": "环球旅讯 TravelDaily",
+          "source_name": "环球旅讯 TravelDaily",
+          "site_id": "traveldaily",
+          "published_at": "2026-12-31T14:30:39Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.877,
+      "importance": 0.5995,
+      "importance_score": 0.877,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9974,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T14:30:39Z",
+      "latest_at": "2026-12-31T14:30:39Z",
+      "primary_item": {
+        "id": "hotelitem_54775febf273",
+        "title": "华为和丽呈达成战略合作，星河AI安心酒店网络落地丽呈璀际酒店",
+        "url": "https://www.traveldaily.cn/article/191252",
         "source": "环球旅讯 TravelDaily",
         "source_name": "环球旅讯 TravelDaily"
       }
@@ -313,7 +431,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -322,7 +440,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "source_count": 2,
@@ -337,7 +455,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         },
         {
           "id": "hotelitem_ca4fc0af45b4",
@@ -346,7 +464,7 @@
           "source": "Agoda",
           "source_name": "Agoda",
           "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "item_count": 2,
@@ -366,8 +484,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
       "primary_item": {
         "id": "hotelitem_cff731c4d16e",
         "title": "Agoda becomes first travel platform regional ... Digital travel platform Agoda is now available as a connector in Muse, Meta’s personal AI agent that w ... October 28, 2026 / Partnership, Product, Technology",
@@ -391,7 +509,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -400,7 +518,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "source_count": 2,
@@ -415,7 +533,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         },
         {
           "id": "hotelitem_c7c15b7680c9",
@@ -424,7 +542,7 @@
           "source": "中国饭店协会",
           "source_name": "中国饭店协会",
           "site_id": "chinahotel",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "item_count": 2,
@@ -444,8 +562,8 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
       "primary_item": {
         "id": "hotelitem_d4370964909c",
         "title": "2025年第五批国家标准绿色饭店公示 全国绿色饭店工作委员会依据国家标准《绿色饭店》（GB/T21084-2007)在全国组织开展国家标准绿色饭店的评定工作。现公布2025年第五批国家标准绿色饭店名单。获评资格仅证明以下企业在严格按照《绿色饭店》国家标准进行贯标后，现场评审时达到国家标准相应等级要求。全国绿色饭店工作委员会将通过暗访、抽查和复审等方式对企业进行审查和定期督导。",
@@ -469,7 +587,7 @@
           "source": "文化和旅游部",
           "source_name": "文化和旅游部",
           "site_id": "mct",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "source_count": 1,
@@ -484,7 +602,7 @@
           "source": "文化和旅游部",
           "source_name": "文化和旅游部",
           "site_id": "mct",
-          "published_at": "2026-12-31T06:35:07.726307Z"
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "item_count": 1,
@@ -503,14 +621,73 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
       "primary_item": {
         "id": "hotelitem_e24d4db30ded",
         "title": "文化和旅游部元旦、春节假期出游提示",
         "url": "https://www.mct.gov.cn/whzx/whyw/202612/t20261228_968030.htm",
         "source": "文化和旅游部",
         "source_name": "文化和旅游部"
+      }
+    },
+    {
+      "story_id": "story_bdc198ba0d49",
+      "title": "Star Resort opens five-villa boutique hotel on Miyako Island",
+      "url": "https://boutiquehotelnews.com/news/hotel/star-resort-nanju-boutique-hotel-miyako-island/?utm_source=rss&utm_medium=rss&utm_campaign=star-resort-nanju-boutique-hotel-miyako-island",
+      "primary_url": "https://boutiquehotelnews.com/news/hotel/star-resort-nanju-boutique-hotel-miyako-island/?utm_source=rss&utm_medium=rss&utm_campaign=star-resort-nanju-boutique-hotel-miyako-island",
+      "source": "Boutique Hotel News",
+      "source_name": "Boutique Hotel News",
+      "sources": [
+        {
+          "id": "hotelitem_bdc198ba0d49",
+          "title": "Star Resort opens five-villa boutique hotel on Miyako Island",
+          "url": "https://boutiquehotelnews.com/news/hotel/star-resort-nanju-boutique-hotel-miyako-island/?utm_source=rss&utm_medium=rss&utm_campaign=star-resort-nanju-boutique-hotel-miyako-island",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-31T10:42:22Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boutique Hotel News"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_bdc198ba0d49",
+          "title": "Star Resort opens five-villa boutique hotel on Miyako Island",
+          "url": "https://boutiquehotelnews.com/news/hotel/star-resort-nanju-boutique-hotel-miyako-island/?utm_source=rss&utm_medium=rss&utm_campaign=star-resort-nanju-boutique-hotel-miyako-island",
+          "source": "Boutique Hotel News",
+          "source_name": "Boutique Hotel News",
+          "site_id": "boutiquehotel",
+          "published_at": "2026-12-31T10:42:22Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8488,
+      "importance": 0.5988,
+      "importance_score": 0.8488,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 0.9939,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T10:42:22Z",
+      "latest_at": "2026-12-31T10:42:22Z",
+      "primary_item": {
+        "id": "hotelitem_bdc198ba0d49",
+        "title": "Star Resort opens five-villa boutique hotel on Miyako Island",
+        "url": "https://boutiquehotelnews.com/news/hotel/star-resort-nanju-boutique-hotel-miyako-island/?utm_source=rss&utm_medium=rss&utm_campaign=star-resort-nanju-boutique-hotel-miyako-island",
+        "source": "Boutique Hotel News",
+        "source_name": "Boutique Hotel News"
       }
     },
     {
@@ -548,14 +725,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8469,
-      "importance": 0.5968,
-      "importance_score": 0.8469,
+      "score": 0.845,
+      "importance": 0.5948,
+      "importance_score": 0.845,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.984,
+        "recency": 0.9741,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -607,14 +784,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8425,
-      "importance": 0.5922,
-      "importance_score": 0.8425,
+      "score": 0.8406,
+      "importance": 0.5903,
+      "importance_score": 0.8406,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.9612,
+        "recency": 0.9513,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -666,14 +843,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8398,
-      "importance": 0.4716,
-      "importance_score": 0.8398,
+      "score": 0.8369,
+      "importance": 0.4696,
+      "importance_score": 0.8369,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.3581,
+        "recency": 0.3482,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -725,14 +902,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8288,
-      "importance": 0.5136,
-      "importance_score": 0.8288,
+      "score": 0.8259,
+      "importance": 0.5116,
+      "importance_score": 0.8259,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5679,
+        "recency": 0.558,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -784,14 +961,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8275,
-      "importance": 0.5127,
-      "importance_score": 0.8275,
+      "score": 0.8246,
+      "importance": 0.5107,
+      "importance_score": 0.8246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.5634,
+        "recency": 0.5535,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -843,14 +1020,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8253,
-      "importance": 0.5623,
-      "importance_score": 0.8253,
+      "score": 0.8224,
+      "importance": 0.5603,
+      "importance_score": 0.8224,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8113,
+        "recency": 0.8014,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -902,14 +1079,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8253,
-      "importance": 0.5623,
-      "importance_score": 0.8253,
+      "score": 0.8224,
+      "importance": 0.5603,
+      "importance_score": 0.8224,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.8114,
+        "recency": 0.8015,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -961,14 +1138,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8175,
-      "importance": 0.557,
-      "importance_score": 0.8175,
+      "score": 0.8146,
+      "importance": 0.555,
+      "importance_score": 0.8146,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.785,
+        "recency": 0.7751,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -986,62 +1163,534 @@
       }
     },
     {
-      "story_id": "story_5979f4123a8e",
-      "title": "众信旅游:全域深耕提质增效 创新赋能领跑行业",
-      "url": "https://www.pinchain.com/article/354639",
-      "primary_url": "https://www.pinchain.com/article/354639",
-      "source": "品橙旅游",
-      "source_name": "品橙旅游",
+      "story_id": "story_74b14c5525a2",
+      "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+      "primary_url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+      "source": "Agoda",
+      "source_name": "Agoda",
       "sources": [
         {
-          "id": "hotelitem_5979f4123a8e",
-          "title": "众信旅游:全域深耕提质增效 创新赋能领跑行业",
-          "url": "https://www.pinchain.com/article/354639",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-31T02:18:51Z"
+          "id": "hotelitem_74b14c5525a2",
+          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "品橙旅游"
+        "Agoda"
       ],
       "items": [
         {
-          "id": "hotelitem_5979f4123a8e",
-          "title": "众信旅游:全域深耕提质增效 创新赋能领跑行业",
-          "url": "https://www.pinchain.com/article/354639",
-          "source": "品橙旅游",
-          "source_name": "品橙旅游",
-          "site_id": "pinchain",
-          "published_at": "2026-12-31T02:18:51Z"
+          "id": "hotelitem_74b14c5525a2",
+          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8167,
-      "importance": 0.5992,
-      "importance_score": 0.8167,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.996,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-31T02:18:51Z",
-      "latest_at": "2026-12-31T02:18:51Z",
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
       "primary_item": {
-        "id": "hotelitem_5979f4123a8e",
-        "title": "众信旅游:全域深耕提质增效 创新赋能领跑行业",
-        "url": "https://www.pinchain.com/article/354639",
-        "source": "品橙旅游",
-        "source_name": "品橙旅游"
+        "id": "hotelitem_74b14c5525a2",
+        "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_138c6d96fddc",
+      "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
+      "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
+      "primary_url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_138c6d96fddc",
+          "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_138c6d96fddc",
+          "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_138c6d96fddc",
+        "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
+        "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_70ff67fbd50a",
+      "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+      "primary_url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_70ff67fbd50a",
+          "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_70ff67fbd50a",
+          "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_70ff67fbd50a",
+        "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_5d77eb803d03",
+      "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+      "primary_url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_5d77eb803d03",
+          "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_5d77eb803d03",
+          "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_5d77eb803d03",
+        "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_2db1a5c95e4e",
+      "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
+      "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
+      "primary_url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_2db1a5c95e4e",
+          "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_2db1a5c95e4e",
+          "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_2db1a5c95e4e",
+        "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
+        "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_2732796fe008",
+      "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
+      "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
+      "primary_url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_2732796fe008",
+          "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_2732796fe008",
+          "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_2732796fe008",
+        "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
+        "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_e08f8ec4eadf",
+      "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
+      "primary_url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_e08f8ec4eadf",
+          "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_e08f8ec4eadf",
+          "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_e08f8ec4eadf",
+        "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_bedbb8aa5914",
+      "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
+      "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
+      "primary_url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_bedbb8aa5914",
+          "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_bedbb8aa5914",
+          "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
+          "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_bedbb8aa5914",
+        "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
+        "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
+        "source": "Agoda",
+        "source_name": "Agoda"
+      }
+    },
+    {
+      "story_id": "story_950f979327ad",
+      "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
+      "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
+      "primary_url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
+      "source": "Agoda",
+      "source_name": "Agoda",
+      "sources": [
+        {
+          "id": "hotelitem_950f979327ad",
+          "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Agoda"
+      ],
+      "items": [
+        {
+          "id": "hotelitem_950f979327ad",
+          "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
+          "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
+          "source": "Agoda",
+          "source_name": "Agoda",
+          "site_id": "agoda_press",
+          "published_at": "2026-12-31T17:16:15.936289Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.6,
+      "importance_score": 0.8125,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.25,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-31T17:16:15.936289Z",
+      "latest_at": "2026-12-31T17:16:15.936289Z",
+      "primary_item": {
+        "id": "hotelitem_950f979327ad",
+        "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
+        "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
+        "source": "Agoda",
+        "source_name": "Agoda"
       }
     },
     {
@@ -1079,14 +1728,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8149,
-      "importance": 0.5654,
-      "importance_score": 0.8149,
+      "score": 0.812,
+      "importance": 0.5634,
+      "importance_score": 0.812,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.827,
+        "recency": 0.8171,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1138,14 +1787,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.813,
-      "importance": 0.4925,
-      "importance_score": 0.813,
+      "score": 0.8101,
+      "importance": 0.4906,
+      "importance_score": 0.8101,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.25,
         "ai_relevance": 1.0,
-        "recency": 0.4627,
+        "recency": 0.4528,
         "story_heat": 0.0
       },
       "category": "watch",
@@ -1160,655 +1809,6 @@
         "url": "https://insights.ehotelier.com/global-news/2026/12/07/radisson-hotel-group-unveils-the-worlds-first-radisson-blu-prototype-room-in-ho-chi-minh-city-2/?utm_source=rss&utm_medium=rss&utm_campaign=radisson-hotel-group-unveils-the-worlds-first-radisson-blu-prototype-room-in-ho-chi-minh-city-2",
         "source": "eHotelier",
         "source_name": "eHotelier"
-      }
-    },
-    {
-      "story_id": "story_32cba1e065b7",
-      "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-      "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-      "primary_url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-      "source": "eHotelier",
-      "source_name": "eHotelier",
-      "sources": [
-        {
-          "id": "hotelitem_32cba1e065b7",
-          "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-          "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-          "source": "eHotelier",
-          "source_name": "eHotelier",
-          "site_id": "ehotelier",
-          "published_at": "2026-12-07T01:55:39Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "eHotelier"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_32cba1e065b7",
-          "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-          "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-          "source": "eHotelier",
-          "source_name": "eHotelier",
-          "site_id": "ehotelier",
-          "published_at": "2026-12-07T01:55:39Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8129,
-      "importance": 0.4925,
-      "importance_score": 0.8129,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 0.4624,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-07T01:55:39Z",
-      "latest_at": "2026-12-07T01:55:39Z",
-      "primary_item": {
-        "id": "hotelitem_32cba1e065b7",
-        "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
-        "url": "https://insights.ehotelier.com/properties/2026/12/07/ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east/?utm_source=rss&utm_medium=rss&utm_campaign=ihg-hotels-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
-        "source": "eHotelier",
-        "source_name": "eHotelier"
-      }
-    },
-    {
-      "story_id": "story_74b14c5525a2",
-      "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-      "primary_url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_74b14c5525a2",
-          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_74b14c5525a2",
-          "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_74b14c5525a2",
-        "title": "Agoda Partners with OLIVE YOUNG to Bring Tra ... As the year-end holiday season approaches, South Korea is shaping up to be a much sought-after destina ... November 30, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/agoda-partners-with-olive-young-to-bring-travelers-more-k-beauty-benefits-this-holiday-season/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_138c6d96fddc",
-      "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
-      "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
-      "primary_url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_138c6d96fddc",
-          "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_138c6d96fddc",
-          "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_138c6d96fddc",
-        "title": "Agoda Reveals Bangkok is Asia’s Top New Year ... Digital travel platform Agoda reveals Bangkok as Asia’s most-searched destination for a New Year’s Eve ... December 28, 2026 / Travel Trends",
-        "url": "https://www.agoda.com/press/agoda-reveals-bangkok-is-asias-top-new-years-eve-getaway/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_70ff67fbd50a",
-      "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
-      "primary_url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_70ff67fbd50a",
-          "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_70ff67fbd50a",
-          "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_70ff67fbd50a",
-        "title": "Agoda and Busan Report Growth in First-Time  ... Digital travel platform Agoda and Busan Metropolitan City are marking the one-year anniversary of thei ... October 30, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/agoda-and-busan-report-growth-in-first-time-and-repeat-visitors-in-first-year-of-partnership/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_5d77eb803d03",
-      "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
-      "primary_url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_5d77eb803d03",
-          "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_5d77eb803d03",
-          "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_5d77eb803d03",
-        "title": "Agoda and Huawei Forge Ecosystem Partnership ... Agoda, a global digital travel platform, and Huawei today announced a partnership that brings Agoda’s  ... December 2, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_2db1a5c95e4e",
-      "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
-      "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
-      "primary_url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_2db1a5c95e4e",
-          "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_2db1a5c95e4e",
-          "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_2db1a5c95e4e",
-        "title": "Agoda recommends five places across Asia wor ... In some cities across Asia, the best reason to head out starts after sunset. Open-air stages, temple c ... December 23, 2026 / Travel Trends",
-        "url": "https://www.agoda.com/press/agoda-recommends-five-places-across-asia-worth-staying-out-for-after-dark/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_2732796fe008",
-      "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
-      "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
-      "primary_url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_2732796fe008",
-          "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_2732796fe008",
-          "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_2732796fe008",
-        "title": "Agoda: Semarang, Indonesia, is the Most Affo ... Digital travel platform Agoda has revealed its list of the most affordable year-end holiday destinatio ... December 18, 2026 / Travel Trends",
-        "url": "https://www.agoda.com/press/agoda-semarang-indonesia-is-the-most-affordable-year-end-holiday-destination-in-asia/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_e08f8ec4eadf",
-      "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
-      "primary_url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_e08f8ec4eadf",
-          "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_e08f8ec4eadf",
-          "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_e08f8ec4eadf",
-        "title": "Chungnam Partners with Digital Travel Platfo ... The province signed an MOU with Agoda on November 6 to attract domestic and international visitors in  ... November 9, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/chungnam-partners-with-digital-travel-platform-agoda-to-welcome-world-youth-day-visitors/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_bedbb8aa5914",
-      "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
-      "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
-      "primary_url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_bedbb8aa5914",
-          "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_bedbb8aa5914",
-          "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
-          "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_bedbb8aa5914",
-        "title": "Da Lat Travel Interest Blooms as Flower Seas ... Digital travel platform Agoda has recorded a 75% year-on-year increase in searches for Da Lat stays be ... December 11, 2026 / Travel Trends",
-        "url": "https://www.agoda.com/press/da-lat-travel-interest-blooms-as-flower-season-opens-agoda/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_950f979327ad",
-      "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
-      "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
-      "primary_url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
-      "source": "Agoda",
-      "source_name": "Agoda",
-      "sources": [
-        {
-          "id": "hotelitem_950f979327ad",
-          "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Agoda"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_950f979327ad",
-          "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
-          "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
-          "source": "Agoda",
-          "source_name": "Agoda",
-          "site_id": "agoda_press",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.6,
-      "importance_score": 0.8125,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_950f979327ad",
-        "title": "H World Group Asia Pacific and Agoda Establi ... [Press Release Source: H World Hotel Management Pte. Ltd.] H World Hotel Management Pte. Ltd. (“ ... October 30, 2026 / Partnership",
-        "url": "https://www.agoda.com/press/h-world-group-asia-pacific-and-agoda-established-five-year-strategic-cooperation-to-accelerate-hotel-expansion-across-asia-pacific/",
-        "source": "Agoda",
-        "source_name": "Agoda"
-      }
-    },
-    {
-      "story_id": "story_e1212207fe71",
-      "title": "指数发布 | 中国住宿业消费指数报告（2026年11月）发布 为贯彻落实提振消费相关政策，真实反映中国住宿餐饮业市场消费情况，以数据引导促消费政策精准发力，为行业发展提供参考建议，中国饭店协会每月公开发布“中国饭店业消费指数体系”，包含“中国住宿业消费指数（China Hotel Industry Consumption Index, HCI）”与“中国餐饮业消费指数（China Catering Industry Consumption Index, CCI）”，欢迎关注。\n本篇发布的是“中国住宿业消费指数”。",
-      "url": "https://www.chinahotel.org.cn/articles/18144",
-      "primary_url": "https://www.chinahotel.org.cn/articles/18144",
-      "source": "中国饭店协会",
-      "source_name": "中国饭店协会",
-      "sources": [
-        {
-          "id": "hotelitem_e1212207fe71",
-          "title": "指数发布 | 中国住宿业消费指数报告（2026年11月）发布 为贯彻落实提振消费相关政策，真实反映中国住宿餐饮业市场消费情况，以数据引导促消费政策精准发力，为行业发展提供参考建议，中国饭店协会每月公开发布“中国饭店业消费指数体系”，包含“中国住宿业消费指数（China Hotel Industry Consumption Index, HCI）”与“中国餐饮业消费指数（China Catering Industry Consumption Index, CCI）”，欢迎关注。\n本篇发布的是“中国住宿业消费指数”。",
-          "url": "https://www.chinahotel.org.cn/articles/18144",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "中国饭店协会"
-      ],
-      "items": [
-        {
-          "id": "hotelitem_e1212207fe71",
-          "title": "指数发布 | 中国住宿业消费指数报告（2026年11月）发布 为贯彻落实提振消费相关政策，真实反映中国住宿餐饮业市场消费情况，以数据引导促消费政策精准发力，为行业发展提供参考建议，中国饭店协会每月公开发布“中国饭店业消费指数体系”，包含“中国住宿业消费指数（China Hotel Industry Consumption Index, HCI）”与“中国餐饮业消费指数（China Catering Industry Consumption Index, CCI）”，欢迎关注。\n本篇发布的是“中国住宿业消费指数”。",
-          "url": "https://www.chinahotel.org.cn/articles/18144",
-          "source": "中国饭店协会",
-          "source_name": "中国饭店协会",
-          "site_id": "chinahotel",
-          "published_at": "2026-12-31T06:35:07.726307Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.81,
-      "importance": 0.6,
-      "importance_score": 0.81,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.25,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-31T06:35:07.726307Z",
-      "latest_at": "2026-12-31T06:35:07.726307Z",
-      "primary_item": {
-        "id": "hotelitem_e1212207fe71",
-        "title": "指数发布 | 中国住宿业消费指数报告（2026年11月）发布 为贯彻落实提振消费相关政策，真实反映中国住宿餐饮业市场消费情况，以数据引导促消费政策精准发力，为行业发展提供参考建议，中国饭店协会每月公开发布“中国饭店业消费指数体系”，包含“中国住宿业消费指数（China Hotel Industry Consumption Index, HCI）”与“中国餐饮业消费指数（China Catering Industry Consumption Index, CCI）”，欢迎关注。\n本篇发布的是“中国住宿业消费指数”。",
-        "url": "https://www.chinahotel.org.cn/articles/18144",
-        "source": "中国饭店协会",
-        "source_name": "中国饭店协会"
       }
     }
   ]
